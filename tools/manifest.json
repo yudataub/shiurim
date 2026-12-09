@@ -52491,7 +52491,8 @@
 "path": "21/4722.mp3",
 "dur": 292,
 "staged": true,
-"pushed": true
+"pushed": true,
+"skip": "הוחלף – זהה למהדורה א (10.12.2026)"
 },
 {
 "rel": "21 - שירי הודיה בלשון הקודש - מהדורה ב\\51 זכור אהבת קדומים והחיה נרדמים וקרב – התבודדות - זכור אהבת קדומים והחיה.mp3",
@@ -52833,6 +52834,17 @@
 "dur": 512,
 "staged": true,
 "pushed": true
+},
+{
+"rel": "21 - שירי הודיה בלשון הקודש - מהדורה ב\\50 ותמיד נספר תהלתך ונהלל לשם תפארתך – תמיד נספר תהילתך.mp3",
+"size": 3454509,
+"ext": "mp3",
+"id": 4754,
+"repo": "shiurim-a53",
+"path": "21/4754.mp3",
+"dur": 191,
+"staged": true,
+"pushed": true
 }
 ],
 "repos": {
@@ -53092,6 +53104,11 @@
 "cleaned": true
 },
 "shiurim-a52": {
+"created": true,
+"pages": true,
+"cleaned": true
+},
+"shiurim-a53": {
 "created": true,
 "pages": true,
 "cleaned": true
