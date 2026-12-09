@@ -209,7 +209,16 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 16px}
 <script src="data.js"></script>
 <script src="videos.js"></script>
 <script>
-(function(){
+// 9.12.2026: מדור המוזיקה נעול בקוד (זכויות יוצרים) – window.MUSIC.x מוצפן (tools/lock.py, AES-GCM + PBKDF2)
+function openMusic(code){
+  var D=window.MUSIC.x, b64=function(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0);});};
+  return crypto.subtle.importKey("raw",new TextEncoder().encode(code),"PBKDF2",false,["deriveKey"]).then(function(base){
+    return crypto.subtle.deriveKey({name:"PBKDF2",salt:b64(D.s),iterations:D.r,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["decrypt"]);
+  }).then(function(key){return crypto.subtle.decrypt({name:"AES-GCM",iv:b64(D.i)},key,b64(D.c));
+  }).then(function(pt){return D.z?new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text():new TextDecoder().decode(pt);
+  }).then(JSON.parse);
+}
+function bootShiurim(){
 "use strict";
 var L = window.LESSONS || [];
 // הנושאים (שם, אימוג'י, תיאור, צבע, קבוצה) מגיעים מ-data.js — נקבעים ב-tools/topics.py
@@ -242,16 +251,19 @@ L.forEach(function(x){
   var top=(x.s||"").split(" / ")[0];if(top)t.subs[top]=1;
 });
 function ord(c){return TM[c]?TM[c].k:99;}   // k=0 הוא הנושא הראשון — לא "חסר"
+var MU=window.MUSIC,LOCKED=!!(MU&&!MU.open);
+if(LOCKED)Object.keys(MU.t).forEach(function(c){if(!tmap[c]){tmap[c]={c:c,items:[],dur:MU.t[c][1],n:MU.t[c][0],locked:1,subs:{}};topics.push(tmap[c]);}});
 topics.sort(function(a,b){return ord(a.c)-ord(b.c);});
-var total=0;L.forEach(function(x){total+=x.d||0;});
-var nSongs=L.filter(function(x){return isMusic(x.c);}).length;
-$("sLessons").textContent=(L.length-nSongs).toLocaleString("he-IL");
+var total=0;L.forEach(function(x){total+=x.d||0;});if(LOCKED)Object.keys(MU.t).forEach(function(c){total+=MU.t[c][1];});
+var nSongs=LOCKED?MU.n:L.filter(function(x){return isMusic(x.c);}).length;
+$("sLessons").textContent=(L.length-(LOCKED?0:nSongs)).toLocaleString("he-IL");
 if(nSongs){$("sSongs").textContent=nSongs.toLocaleString("he-IL");$("sSongsBox").hidden=false;}
 // ----- סרטונים: לא עולים ל-GitHub, מקושרים לגוגל דרייב (videos.js נבנה מאינדקס הדרייב) -----
 var V=window.VIDEOS||[],vById={},vTopics=[],vMap={};
 V.forEach(function(x){vById[x.v]=x;if(!vMap[x.c]){vMap[x.c]={c:x.c,items:[]};vTopics.push(vMap[x.c]);}vMap[x.c].items.push(x);});
+if(LOCKED)Object.keys(MU.vt||{}).forEach(function(c){if(!vMap[c]){vMap[c]={c:c,items:[],n:MU.vt[c],locked:1};vTopics.push(vMap[c]);}});
 vTopics.sort(function(a,b){return ord(a.c)-ord(b.c);});
-if(V.length){$("sVideos").textContent=V.length.toLocaleString("he-IL");$("sVideosBox").hidden=false;}
+if(V.length){$("sVideos").textContent=(V.length+(LOCKED?Object.keys(MU.vt||{}).reduce(function(a,c){return a+MU.vt[c];},0):0)).toLocaleString("he-IL");$("sVideosBox").hidden=false;}
 // תיאור כרטיס סרטונים = שמות הקבוצות הגדולות שבו (תיאור הנושא נכתב לשיעורי השמע)
 function vSubs(t){var c={};t.items.forEach(function(x){var g=(x.s||"").split(" · ")[0];if(g&&g!=="שיעורים כלליים")c[g]=(c[g]||0)+1;});
   return Object.keys(c).sort(function(a,b){return c[b]-c[a];}).slice(0,4).join(" · ");}
@@ -301,8 +313,8 @@ function renderHome(){
   queue=[];
   function card(t){
     return '<a class="topic" href="#t='+encodeURIComponent(t.c)+'" style="--tint:'+tint(t)+'">'+
-      '<div class="em">'+icon(t)+'</div><div><h3>'+esc(topicName(t.c))+'</h3>'+
-      '<div class="meta">'+t.items.length+' '+unit(t.c)+(t.dur?' · '+hrs(t.dur):'')+'</div>'+
+      '<div class="em">'+icon(t)+'</div><div><h3>'+(t.locked?'🔒 ':'')+esc(topicName(t.c))+'</h3>'+
+      '<div class="meta">'+(t.n||t.items.length)+' '+unit(t.c)+(t.dur?' · '+hrs(t.dur):'')+'</div>'+
       '<div class="subs">'+esc((TM[t.c]||{}).d||"")+'</div></div></a>';
   }
   var G=[["lessons","📚 שיעורים והרצאות"],["music","🎵 מוזיקה"]];
@@ -311,14 +323,28 @@ function renderHome(){
     return ts.length?'<h2 class="sec-h'+(k?' m2':'')+'">'+g[1]+'</h2><div class="grid">'+ts.map(card).join("")+'</div>':'';
   }).join("")+(vTopics.length?'<h2 class="sec-h m2">🎬 סרטונים</h2><div class="grid">'+vTopics.map(function(t){
     return '<a class="topic" href="#v='+encodeURIComponent(t.c)+'" style="--tint:'+tint(t)+'">'+
-      '<div class="em">'+icon(t)+'</div><div><h3>'+esc(topicName(t.c))+'</h3>'+
-      '<div class="meta">'+t.items.length+' סרטונים</div>'+
+      '<div class="em">'+icon(t)+'</div><div><h3>'+(t.locked?'🔒 ':'')+esc(topicName(t.c))+'</h3>'+
+      '<div class="meta">'+(t.n||t.items.length)+' סרטונים</div>'+
       '<div class="subs">'+esc(vSubs(t))+'</div></div></a>';
   }).join("")+'</div>':'');
 }
 
+function lockForm(t,video){
+  view.innerHTML='<div class="crumbs"><a class="back" href="#">→ כל הנושאים</a></div>'+
+    '<div class="vh" style="--tint:'+tint(t)+'"><div class="em">'+icon(t)+'</div><div><h2>🔒 '+(video?'🎬 ':'')+esc(topicName(t.c))+'</h2>'+
+    '<div class="meta">'+(t.n||0)+' '+(video?'סרטונים':unit(t.c))+' · מדור המוזיקה פתוח בקוד גישה</div></div></div>'+
+    '<form id="mkF" style="max-width:340px;margin:30px auto;text-align:center" autocomplete="off">'+
+    '<input id="mkC" type="password" inputmode="numeric" aria-label="קוד גישה" placeholder="קוד גישה" style="width:100%;box-sizing:border-box;padding:12px;font-size:20px;text-align:center;border:2px solid #ccc;border-radius:10px;direction:ltr">'+
+    '<button style="margin-top:12px;width:100%;padding:12px;font-size:18px;font-weight:700;border:0;border-radius:10px;background:#1e2a44;color:#fff;cursor:pointer">🔓 פתיחה</button>'+
+    '<div id="mkE" style="color:#c62828;min-height:24px;margin-top:10px"></div></form>';
+  $("mkF").onsubmit=function(ev){ev.preventDefault();var c=$("mkC").value.trim();$("mkE").textContent="פותח…";
+    openMusic(c).then(function(){try{localStorage.setItem("shiurim.mk",c);}catch(e){}location.reload();},
+      function(){$("mkE").textContent="קוד שגוי";});};
+  window.scrollTo(0,0);
+}
 function renderVideoTopic(key){
   var t=vMap[key];if(!t){renderHome();return;}
+  if(t.locked){lockForm(t,true);return;}
   var groups={},order=[];
   t.items.forEach(function(x){var g=x.s||"";if(!groups[g]){groups[g]=[];order.push(g);}groups[g].push(x);});
   order.sort(function(a,b){return (a==="")-(b==="")||a.localeCompare(b,"he",{numeric:true});});
@@ -339,6 +365,7 @@ function renderTopic(key){
   if(!TM[key]&&OLD[key])key=OLD[key];
   var t=topics.filter(function(t){return t.c===key;})[0];
   if(!t){renderHome();return;}
+  if(t.locked){lockForm(t,false);return;}
   var k=topics.indexOf(t);
   var groups={},order=[];
   t.items.forEach(function(x){var g=x.s||"";if(!groups[g]){groups[g]=[];order.push(g);}groups[g].push(x);});
@@ -509,6 +536,13 @@ route();
 if(mv0)openVideo(decodeURIComponent(mv0[1]));
 if(m)openLesson(+m[1]);
 if(!L.length)view.innerHTML='<div class="empty">הקטלוג בבנייה — השיעורים עולים כעת 🎧</div>';
+}
+(function(){
+  var M=window.MUSIC,c=null;try{c=localStorage.getItem("shiurim.mk");}catch(e){}
+  if(!M||!c||!window.crypto||!crypto.subtle){bootShiurim();return;}
+  openMusic(c).then(function(d){
+    window.LESSONS=(window.LESSONS||[]).concat(d.l);window.VIDEOS=(window.VIDEOS||[]).concat(d.v);M.open=1;
+  },function(){try{localStorage.removeItem("shiurim.mk");}catch(e){}}).then(bootShiurim);
 })();
 </script>
 <!-- archive link: C:\sfarim-og\sitelink.py -->

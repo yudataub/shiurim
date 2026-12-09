@@ -341,21 +341,45 @@ def catalog(m):
     used = {x["c"] for x in items}
     meta = [dict(id=t[0], e=t[1], n=t[2], d=t[3], a=PALETTE[k % len(PALETTE)], g=t[4])
             for k, t in enumerate(layout.TOPICS) if t[0] in used]
+    # 9.12.2026, the user: "תשים למדור זה (שירים) סיסמה 4444 – יתכן שיש זכויות יוצרים". The songs and the music videos
+    # go into data.js only encrypted (tools/lock.py, the same lock as podcasts/veahavta); the code comes from LOCK_CODE
+    # and is never written to a file. Without LOCK_CODE the songs are left out – never published open.
+    videos()
+    music = {t[0] for t in layout.TOPICS if t[4] == "music"}
+    songs = [x for x in items if x["c"] in music]
+    items = [x for x in items if x["c"] not in music]
+    locked = None
+    code = os.environ.get("LOCK_CODE", "").strip()
+    if songs or MUSIC_VIDEOS:
+        if code:
+            from lock import encrypt
+            cnt = collections.defaultdict(lambda: [0, 0])
+            for x in songs:
+                cnt[x["c"]][0] += 1; cnt[x["c"]][1] += x.get("d", 0)
+            vcnt = collections.Counter(x["c"] for x in MUSIC_VIDEOS)
+            locked = {"n": len(songs), "t": cnt, "vt": vcnt,
+                      "x": encrypt(code, json.dumps({"l": songs, "v": MUSIC_VIDEOS}, ensure_ascii=False, separators=(",", ":")), z=True)}
+        else:
+            log("⚠️ אין LOCK_CODE – השירים (%d) והסרטונים שלהם לא נכנסים לקטלוג" % len(songs))
     out = os.path.join(CATALOG_DIR, "data.js")
     with open(out, "w", encoding="utf-8") as fh:
         fh.write("// נוצר ע\"י tools/publish.py catalog - אל תערכו ידנית\nwindow.TOPICS=")
         json.dump(meta, fh, ensure_ascii=False, separators=(",", ":"))
         fh.write(";\nwindow.LESSONS=")
         json.dump(items, fh, ensure_ascii=False, separators=(",", ":"))
+        fh.write(";\nwindow.MUSIC=")
+        json.dump(locked, fh, ensure_ascii=False, separators=(",", ":"))
         fh.write(";\nwindow.LESSONS_UPDATED=%s;\n" % json.dumps(time.strftime("%d/%m/%Y")))
-    log("catalog: %d שיעורים ב-data.js" % len(items))
-    videos()
+    log("catalog: %d שיעורים ב-data.js, %d שירים נעולים" % (len(items), len(songs) if locked else 0))
     publish_catalog(len(items))
 
 
 # ---------- videos ----------
 DRIVE_DB = r"C:\shiurim-audio\driveindex\drive.db"
 ROOT_FOLDER_ID = "13knIy4kTKDY7lyIwFjqki5Uleg9Ja3PF"   # "אייר" בגוגל דרייב
+
+
+MUSIC_VIDEOS = []
 
 
 def videos():
@@ -387,6 +411,11 @@ def videos():
         seen.add(k); uniq.append(x)
     for x in uniq:
         del x["_l"]
+    # 9.12.2026, the user: the music section is locked with a code (copyright) – its videos go into the locked part too
+    global MUSIC_VIDEOS
+    music = {t[0] for t in layout.TOPICS if t[4] == "music"}
+    MUSIC_VIDEOS = [x for x in uniq if x["c"] in music]
+    uniq = [x for x in uniq if x["c"] not in music]
     out = os.path.join(CATALOG_DIR, "videos.js")
     with open(out, "w", encoding="utf-8") as fh:
         fh.write("// נוצר ע\"י tools/publish.py catalog - סרטונים בגוגל דרייב\nwindow.VIDEOS=")
@@ -402,7 +431,7 @@ def publish_catalog(n):
     if not os.path.isdir(os.path.join(d, ".git")):
         return
     git(d, "add", "index.html", "data.js", "videos.js", "README.md", ".nojekyll", ".gitignore",
-        "tools/publish.py", "tools/layout.py", "tools/manifest.json", "HANDOFF.md")
+        "tools/publish.py", "tools/lock.py", "tools/layout.py", "tools/manifest.json", "HANDOFF.md")
     if not git(d, "diff", "--cached", "--name-only").strip():
         return
     git(d, "commit", "-q", "-m", "catalog: %d lessons" % n)
