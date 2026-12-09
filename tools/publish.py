@@ -341,36 +341,24 @@ def catalog(m):
     used = {x["c"] for x in items}
     meta = [dict(id=t[0], e=t[1], n=t[2], d=t[3], a=PALETTE[k % len(PALETTE)], g=t[4])
             for k, t in enumerate(layout.TOPICS) if t[0] in used]
-    # 9.12.2026, the user: "תשים למדור זה (שירים) סיסמה 4444 – יתכן שיש זכויות יוצרים". The songs and the music videos
-    # go into data.js only encrypted (tools/lock.py, the same lock as podcasts/veahavta); the code comes from LOCK_CODE
-    # and is never written to a file. Without LOCK_CODE the songs are left out – never published open.
+    # 9.12.2026, the user: first the songs, then "אי אפשר יהיה לעבור לקטלוג השיעורים בלי להקיש קוד" – the whole catalog
+    # (topics, lessons, songs, videos) goes into data.js only encrypted (tools/lock.py, the same lock as podcasts/veahavta).
+    # The code comes from LOCK_CODE and is never written to a file. Without it nothing is written – never published open.
     videos()
-    music = {t[0] for t in layout.TOPICS if t[4] == "music"}
-    songs = [x for x in items if x["c"] in music]
-    items = [x for x in items if x["c"] not in music]
-    locked = None
     code = os.environ.get("LOCK_CODE", "").strip()
-    if songs or MUSIC_VIDEOS:
-        if code:
-            from lock import encrypt
-            cnt = collections.defaultdict(lambda: [0, 0])
-            for x in songs:
-                cnt[x["c"]][0] += 1; cnt[x["c"]][1] += x.get("d", 0)
-            vcnt = collections.Counter(x["c"] for x in MUSIC_VIDEOS)
-            locked = {"n": len(songs), "t": cnt, "vt": vcnt,
-                      "x": encrypt(code, json.dumps({"l": songs, "v": MUSIC_VIDEOS}, ensure_ascii=False, separators=(",", ":")), z=True)}
-        else:
-            log("⚠️ אין LOCK_CODE – השירים (%d) והסרטונים שלהם לא נכנסים לקטלוג" % len(songs))
+    if not code:
+        log("⚠️ אין LOCK_CODE – הקטלוג נעול בקוד ולא נכתב (data.js נשאר כמו שהוא)")
+        return
+    from lock import encrypt
+    data = {"topics": meta, "lessons": items, "videos": ALL_VIDEOS, "updated": time.strftime("%d/%m/%Y")}
     out = os.path.join(CATALOG_DIR, "data.js")
     with open(out, "w", encoding="utf-8") as fh:
-        fh.write("// נוצר ע\"י tools/publish.py catalog - אל תערכו ידנית\nwindow.TOPICS=")
-        json.dump(meta, fh, ensure_ascii=False, separators=(",", ":"))
-        fh.write(";\nwindow.LESSONS=")
-        json.dump(items, fh, ensure_ascii=False, separators=(",", ":"))
-        fh.write(";\nwindow.MUSIC=")
-        json.dump(locked, fh, ensure_ascii=False, separators=(",", ":"))
-        fh.write(";\nwindow.LESSONS_UPDATED=%s;\n" % json.dumps(time.strftime("%d/%m/%Y")))
-    log("catalog: %d שיעורים ב-data.js, %d שירים נעולים" % (len(items), len(songs) if locked else 0))
+        fh.write("// נוצר ע\"י tools/publish.py catalog - אל תערכו ידנית. הקטלוג מוצפן (קוד גישה)\nwindow.LOCKED=")
+        json.dump(encrypt(code, json.dumps(data, ensure_ascii=False, separators=(",", ":")), z=True), fh, separators=(",", ":"))
+        fh.write(";\n")
+    with open(os.path.join(CATALOG_DIR, "videos.js"), "w", encoding="utf-8") as fh:
+        fh.write("// הסרטונים בתוך data.js המוצפן\nwindow.VIDEOS=[];\n")
+    log("catalog: %d שיעורים ושירים, %d סרטונים – מוצפנים ב-data.js" % (len(items), len(ALL_VIDEOS)))
     publish_catalog(len(items))
 
 
@@ -379,7 +367,7 @@ DRIVE_DB = r"C:\shiurim-audio\driveindex\drive.db"
 ROOT_FOLDER_ID = "13knIy4kTKDY7lyIwFjqki5Uleg9Ja3PF"   # "אייר" בגוגל דרייב
 
 
-MUSIC_VIDEOS = []
+ALL_VIDEOS = []
 
 
 def videos():
@@ -411,16 +399,8 @@ def videos():
         seen.add(k); uniq.append(x)
     for x in uniq:
         del x["_l"]
-    # 9.12.2026, the user: the music section is locked with a code (copyright) – its videos go into the locked part too
-    global MUSIC_VIDEOS
-    music = {t[0] for t in layout.TOPICS if t[4] == "music"}
-    MUSIC_VIDEOS = [x for x in uniq if x["c"] in music]
-    uniq = [x for x in uniq if x["c"] not in music]
-    out = os.path.join(CATALOG_DIR, "videos.js")
-    with open(out, "w", encoding="utf-8") as fh:
-        fh.write("// נוצר ע\"י tools/publish.py catalog - סרטונים בגוגל דרייב\nwindow.VIDEOS=")
-        json.dump(uniq, fh, ensure_ascii=False, separators=(",", ":"))
-        fh.write(";\n")
+    global ALL_VIDEOS
+    ALL_VIDEOS = uniq   # 9.12.2026: the videos go into the encrypted data.js (catalog()), videos.js stays empty
     log("videos: %d סרטונים (%d כפילויות הוסתרו)" % (len(uniq), len(items) - len(uniq)))
     return len(uniq)
 

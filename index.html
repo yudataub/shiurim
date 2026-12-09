@@ -210,8 +210,9 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 16px}
 <script src="videos.js"></script>
 <script>
 // 9.12.2026: מדור המוזיקה נעול בקוד (זכויות יוצרים) – window.MUSIC.x מוצפן (tools/lock.py, AES-GCM + PBKDF2)
-function openMusic(code){
-  var D=window.MUSIC.x, b64=function(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0);});};
+function openMusic(code){return openLocked(code,window.MUSIC.x);}
+function openLocked(code,D){
+  D=D||window.LOCKED;var b64=function(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0);});};
   return crypto.subtle.importKey("raw",new TextEncoder().encode(code),"PBKDF2",false,["deriveKey"]).then(function(base){
     return crypto.subtle.deriveKey({name:"PBKDF2",salt:b64(D.s),iterations:D.r,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["decrypt"]);
   }).then(function(key){return crypto.subtle.decrypt({name:"AES-GCM",iv:b64(D.i)},key,b64(D.c));
@@ -538,11 +539,21 @@ if(m)openLesson(+m[1]);
 if(!L.length)view.innerHTML='<div class="empty">הקטלוג בבנייה — השיעורים עולים כעת 🎧</div>';
 }
 (function(){
-  var M=window.MUSIC,c=null;try{c=localStorage.getItem("shiurim.mk");}catch(e){}
-  if(!M||!c||!window.crypto||!crypto.subtle){bootShiurim();return;}
-  openMusic(c).then(function(d){
-    window.LESSONS=(window.LESSONS||[]).concat(d.l);window.VIDEOS=(window.VIDEOS||[]).concat(d.v);M.open=1;
-  },function(){try{localStorage.removeItem("shiurim.mk");}catch(e){}}).then(bootShiurim);
+  // 9.12.2026: כל הקטלוג נעול בקוד גישה – data.js מכיל רק window.LOCKED מוצפן
+  function show(d){window.TOPICS=d.topics;window.LESSONS=d.lessons;window.VIDEOS=d.videos;window.LESSONS_UPDATED=d.updated;window.MUSIC=null;bootShiurim();}
+  function form(){
+    document.getElementById("view").innerHTML='<form id="mkF" style="max-width:340px;margin:40px auto;text-align:center" autocomplete="off">'+
+      '<h2 style="margin:0 0 8px">🔒 הקטלוג נפתח בקוד גישה</h2>'+
+      '<input id="mkC" type="password" inputmode="numeric" aria-label="קוד גישה" placeholder="קוד גישה" autofocus style="width:100%;box-sizing:border-box;padding:12px;font-size:20px;text-align:center;border:2px solid #ccc;border-radius:10px;direction:ltr">'+
+      '<button style="margin-top:12px;width:100%;padding:12px;font-size:18px;font-weight:700;border:0;border-radius:10px;background:#1e2a44;color:#fff;cursor:pointer">🔓 כניסה</button>'+
+      '<div id="mkE" style="color:#c62828;min-height:24px;margin-top:10px"></div></form>';
+    document.getElementById("mkF").onsubmit=function(ev){ev.preventDefault();var c=document.getElementById("mkC").value.trim(),e=document.getElementById("mkE");e.textContent="פותח…";
+      openLocked(c).then(function(d){try{localStorage.setItem("shiurim.mk",c);}catch(x){}show(d);},function(){e.textContent="קוד שגוי";});};
+  }
+  if(!window.LOCKED){bootShiurim();return;}
+  if(!window.crypto||!crypto.subtle){document.getElementById("view").innerHTML='<div class="empty">הדפדפן לא תומך בפתיחת הקטלוג</div>';return;}
+  var c=null;try{c=localStorage.getItem("shiurim.mk");}catch(e){}
+  if(c)openLocked(c).then(show,function(){try{localStorage.removeItem("shiurim.mk");}catch(e){}form();});else form();
 })();
 </script>
 <!-- archive link: C:\sfarim-og\sitelink.py -->
