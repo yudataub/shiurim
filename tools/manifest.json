@@ -57529,669 +57529,891 @@
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\בני - יעקב שוואקי.mp3",
-"size": 3696935,
+"size": 3696963,
 "ext": "bin",
 "enc": 1,
 "id": 5145,
 "repo": "shiurim-a59",
-"path": "22/5145.bin"
+"path": "22/5145.bin",
+"dur": 304,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\בני - מיכאל שטרייכר.mp3",
-"size": 4757170,
+"size": 4757198,
 "ext": "bin",
 "enc": 1,
 "id": 5146,
 "repo": "shiurim-a59",
-"path": "22/5146.bin"
+"path": "22/5146.bin",
+"dur": 297,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\בעל הבית - שלמה כהן.mp3",
-"size": 8237843,
+"size": 8237871,
 "ext": "bin",
 "enc": 1,
 "id": 5147,
 "repo": "shiurim-a59",
-"path": "22/5147.bin"
+"path": "22/5147.bin",
+"dur": 343,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ברוגז - מרדכי בן דוד.mp3",
-"size": 5864133,
+"size": 5864161,
 "ext": "bin",
 "enc": 1,
 "id": 5148,
 "repo": "shiurim-a59",
-"path": "22/5148.bin"
+"path": "22/5148.bin",
+"dur": 292,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ברכי נפשי - חיים בנט.mp3",
-"size": 4354264,
+"size": 4354292,
 "ext": "bin",
 "enc": 1,
 "id": 5149,
 "repo": "shiurim-a59",
-"path": "22/5149.bin"
+"path": "22/5149.bin",
+"dur": 272,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ברכי נפשי - מייקל רזניק.mp3",
-"size": 4546646,
+"size": 4546674,
 "ext": "bin",
 "enc": 1,
 "id": 5150,
 "repo": "shiurim-a59",
-"path": "22/5150.bin"
+"path": "22/5150.bin",
+"dur": 284,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ברכי נפשי - פרחי לונדון.mp3",
-"size": 3865003,
+"size": 3865031,
 "ext": "bin",
 "enc": 1,
 "id": 5151,
 "repo": "shiurim-a59",
-"path": "22/5151.bin"
+"path": "22/5151.bin",
+"dur": 239,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ברכי נפשי - שלמה קרליבך.mp3",
-"size": 5619713,
+"size": 5619741,
 "ext": "bin",
 "enc": 1,
 "id": 5152,
 "repo": "shiurim-a59",
-"path": "22/5152.bin"
+"path": "22/5152.bin",
+"dur": 234,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ברכנו אבינו - הרב משה שמואל שפירא.mp3",
-"size": 864875,
+"size": 864903,
 "ext": "bin",
 "enc": 1,
 "id": 5153,
 "repo": "shiurim-a59",
-"path": "22/5153.bin"
+"path": "22/5153.bin",
+"dur": 214,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ברכת הבנים- אוהד מושקוביץ.mp3",
-"size": 5481292,
+"size": 5481320,
 "ext": "bin",
 "enc": 1,
 "id": 5154,
 "repo": "shiurim-a59",
-"path": "22/5154.bin"
+"path": "22/5154.bin",
+"dur": 228,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ברכת הילדים לליל שבת - מיכאל שטרייכר.mp3",
-"size": 11660740,
+"size": 11660768,
 "ext": "bin",
 "enc": 1,
 "id": 5155,
 "repo": "shiurim-a59",
-"path": "22/5155.bin"
+"path": "22/5155.bin",
+"dur": 291,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ברשות - יעקב שוואקי.mp3",
-"size": 5525504,
+"size": 5525532,
 "ext": "bin",
 "enc": 1,
 "id": 5156,
 "repo": "shiurim-a59",
-"path": "22/5156.bin"
+"path": "22/5156.bin",
+"dur": 345,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\בשם השם - יוחנן שפירו ושלומי דאסקל.wma",
-"size": 2294482,
+"size": 3378645,
 "ext": "bin",
 "enc": 1,
 "id": 5157,
 "repo": "shiurim-a59",
-"path": "22/5157.bin"
+"path": "22/5157.bin",
+"dur": 141,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ה-נפתלי-קמפה-לב-נשבר.mp3",
-"size": 3443310,
+"size": 3443338,
 "ext": "bin",
 "enc": 1,
 "id": 5158,
 "repo": "shiurim-a59",
-"path": "22/5158.bin"
+"path": "22/5158.bin",
+"dur": 215,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הבט - גדעון לוין.mp3",
-"size": 5278962,
+"size": 5278990,
 "ext": "bin",
 "enc": 1,
 "id": 5159,
 "repo": "shiurim-a59",
-"path": "22/5159.bin"
+"path": "22/5159.bin",
+"dur": 322,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הבט - יעקב שוואקי.mp3",
-"size": 3331116,
+"size": 3331144,
 "ext": "bin",
 "enc": 1,
 "id": 5160,
 "repo": "shiurim-a59",
-"path": "22/5160.bin"
+"path": "22/5160.bin",
+"dur": 274,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הבט - מרדכי בן דוד.mp3",
-"size": 4799892,
+"size": 4799920,
 "ext": "bin",
 "enc": 1,
 "id": 5161,
 "repo": "shiurim-a59",
-"path": "22/5161.bin"
+"path": "22/5161.bin",
+"dur": 296,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הבט משמים - להקת דביקות.mp3",
-"size": 5497797,
+"size": 5497825,
 "ext": "bin",
 "enc": 1,
 "id": 5162,
 "repo": "shiurim-a59",
-"path": "22/5162.bin"
+"path": "22/5162.bin",
+"dur": 341,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הבטחת הארץ - מוטי זינגבוים.mp3",
-"size": 6951424,
+"size": 6951452,
 "ext": "bin",
 "enc": 1,
 "id": 5163,
 "repo": "shiurim-a59",
-"path": "22/5163.bin"
+"path": "22/5163.bin",
+"dur": 422,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הבל הבלים - מרדכי בן דוד.mp3",
-"size": 13249708,
+"size": 13249736,
 "ext": "bin",
 "enc": 1,
 "id": 5164,
 "repo": "shiurim-a59",
-"path": "22/5164.bin"
+"path": "22/5164.bin",
+"dur": 331,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הוא יבנה בית - אברהם פריד.mp3",
-"size": 6972557,
+"size": 6972585,
 "ext": "bin",
 "enc": 1,
 "id": 5165,
 "repo": "shiurim-a59",
-"path": "22/5165.bin"
+"path": "22/5165.bin",
+"dur": 436,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הורני השם - יהודה גלאנץ.mp3",
-"size": 4907008,
+"size": 4907036,
 "ext": "bin",
 "enc": 1,
 "id": 5166,
 "repo": "shiurim-a59",
-"path": "22/5166.bin"
+"path": "22/5166.bin",
+"dur": 245,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הטיבה ברצונך - פרחי צליל וזמר.mp3",
-"size": 4366177,
+"size": 4366205,
 "ext": "bin",
 "enc": 1,
 "id": 5167,
 "repo": "shiurim-a59",
-"path": "22/5167.bin"
+"path": "22/5167.bin",
+"dur": 272,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\היטיבה ברצונך - אלי ליפסקר.mp3",
-"size": 4571306,
+"size": 4571334,
 "ext": "bin",
 "enc": 1,
 "id": 5168,
 "repo": "shiurim-a59",
-"path": "22/5168.bin"
+"path": "22/5168.bin",
+"dur": 286,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\היטיבה ברצונך.mp3",
-"size": 4571306,
+"size": 4571334,
 "ext": "bin",
 "enc": 1,
 "id": 5169,
 "repo": "shiurim-a59",
-"path": "22/5169.bin"
+"path": "22/5169.bin",
+"dur": 286,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\המלאך - עמית ליסטוונד.mp3",
-"size": 6439796,
+"size": 6439824,
 "ext": "bin",
 "enc": 1,
 "id": 5170,
 "repo": "shiurim-a59",
-"path": "22/5170.bin"
+"path": "22/5170.bin",
+"dur": 401,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\המלאך - שלומי דקס.mp3",
-"size": 6326267,
+"size": 6326295,
 "ext": "bin",
 "enc": 1,
 "id": 5171,
 "repo": "shiurim-a59",
-"path": "22/5171.bin"
+"path": "22/5171.bin",
+"dur": 390,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\המלאך הגואל - תזמורת שלהבת.mp3",
-"size": 4687540,
+"size": 4687568,
 "ext": "bin",
 "enc": 1,
 "id": 5172,
 "repo": "shiurim-a59",
-"path": "22/5172.bin"
+"path": "22/5172.bin",
+"dur": 293,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הנה אנוכי - מרדכי בן דוד.mp3",
-"size": 5610333,
+"size": 5610361,
 "ext": "bin",
 "enc": 1,
 "id": 5173,
 "repo": "shiurim-a59",
-"path": "22/5173.bin"
+"path": "22/5173.bin",
+"dur": 259,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הנני בידך - אברהם פריד.mp3",
-"size": 16165487,
+"size": 16165515,
 "ext": "bin",
 "enc": 1,
 "id": 5174,
 "repo": "shiurim-a59",
-"path": "22/5174.bin"
+"path": "22/5174.bin",
+"dur": 389,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הנני רופא לך - מרדכי בן דוד.mp3",
-"size": 11747392,
+"size": 11747420,
 "ext": "bin",
 "enc": 1,
 "id": 5175,
 "repo": "shiurim-a59",
-"path": "22/5175.bin"
+"path": "22/5175.bin",
+"dur": 294,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הנשמה בקרבי - מוטי שטיינמץ.mp3",
-"size": 10644767,
+"size": 10644795,
 "ext": "bin",
 "enc": 1,
 "id": 5176,
 "repo": "shiurim-a59",
-"path": "22/5176.bin"
+"path": "22/5176.bin",
+"dur": 265,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הסנה בוער - אהרון רזאל.mp3",
-"size": 3790181,
+"size": 3790209,
 "ext": "bin",
 "enc": 1,
 "id": 5177,
 "repo": "shiurim-a59",
-"path": "22/5177.bin"
+"path": "22/5177.bin",
+"dur": 237,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הקשיבה - להקת שלשלת.mp3",
-"size": 5637543,
+"size": 5637571,
 "ext": "bin",
 "enc": 1,
 "id": 5178,
 "repo": "shiurim-a59",
-"path": "22/5178.bin"
+"path": "22/5178.bin",
+"dur": 470,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הקשיבה - מרדכי בן דוד.mp3",
-"size": 6244294,
+"size": 6244322,
 "ext": "bin",
 "enc": 1,
 "id": 5179,
 "repo": "shiurim-a59",
-"path": "22/5179.bin"
+"path": "22/5179.bin",
+"dur": 311,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\הרשי הראשון - שמחה פרידמן.mp3",
-"size": 15630096,
+"size": 15630124,
 "ext": "bin",
 "enc": 1,
 "id": 5180,
 "repo": "shiurim-a59",
-"path": "22/5180.bin"
+"path": "22/5180.bin",
+"dur": 383,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\השבעתי - דודי קאליש וחים ישראלי.mp3",
-"size": 11796488,
+"size": 11796516,
 "ext": "bin",
 "enc": 1,
 "id": 5181,
 "repo": "shiurim-a59",
-"path": "22/5181.bin"
+"path": "22/5181.bin",
+"dur": 293,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\השם השם - אברהם פריד.mp3",
-"size": 6760448,
+"size": 6760476,
 "ext": "bin",
 "enc": 1,
 "id": 5182,
 "repo": "shiurim-a59",
-"path": "22/5182.bin"
+"path": "22/5182.bin",
+"dur": 423,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\השם מלא רחמים - בני הרבנים.mp3",
-"size": 5090957,
+"size": 5090985,
 "ext": "bin",
 "enc": 1,
 "id": 5183,
 "repo": "shiurim-a59",
-"path": "22/5183.bin"
+"path": "22/5183.bin",
+"dur": 318,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\השקיפה - ברוך לווין.mp3",
-"size": 8947039,
+"size": 8947067,
 "ext": "bin",
 "enc": 1,
 "id": 5184,
 "repo": "shiurim-a59",
-"path": "22/5184.bin"
+"path": "22/5184.bin",
+"dur": 368,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\התקבצו מלאכים - יהודה דים.mp3",
-"size": 5678768,
+"size": 5678796,
 "ext": "bin",
 "enc": 1,
 "id": 5185,
 "repo": "shiurim-a59",
-"path": "22/5185.bin"
+"path": "22/5185.bin",
+"dur": 355,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ואז יהיה כל ישראל - חיים ישראל.mp3",
-"size": 4873637,
+"size": 4873665,
 "ext": "bin",
 "enc": 1,
 "id": 5186,
 "repo": "shiurim-a59",
-"path": "22/5186.bin"
+"path": "22/5186.bin",
+"dur": 304,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ואנחנו לא נדע - מרדכי בן דוד.mp3",
-"size": 5126625,
+"size": 5126653,
 "ext": "bin",
 "enc": 1,
 "id": 5187,
 "repo": "shiurim-a59",
-"path": "22/5187.bin"
+"path": "22/5187.bin",
+"dur": 254,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ואני בחסדך בטחתי - מרדכי בן דוד.mp3",
-"size": 4980466,
+"size": 4980494,
 "ext": "bin",
 "enc": 1,
 "id": 5188,
 "repo": "shiurim-a59",
-"path": "22/5188.bin"
+"path": "22/5188.bin",
+"dur": 311,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ואני תפילתי - מרדכי בן דוד.mp3",
-"size": 4172106,
+"size": 4172134,
 "ext": "bin",
 "enc": 1,
 "id": 5189,
 "repo": "shiurim-a59",
-"path": "22/5189.bin"
+"path": "22/5189.bin",
+"dur": 207,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ואני תפלתי - מרדכי בן דוד.mp3",
-"size": 5203550,
+"size": 5203578,
 "ext": "bin",
 "enc": 1,
 "id": 5190,
 "repo": "shiurim-a59",
-"path": "22/5190.bin"
+"path": "22/5190.bin",
+"dur": 322,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ואפיל תחינתי - יואלי דיקמן.mp3",
-"size": 13809216,
+"size": 13809244,
 "ext": "bin",
 "enc": 1,
 "id": 5191,
 "repo": "shiurim-a59",
-"path": "22/5191.bin"
+"path": "22/5191.bin",
+"dur": 340,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ואפילו בהסתרה - יואלי קליין.mp3",
-"size": 5955308,
+"size": 5955336,
 "ext": "bin",
 "enc": 1,
 "id": 5192,
 "repo": "shiurim-a59",
-"path": "22/5192.bin"
+"path": "22/5192.bin",
+"dur": 372,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ואתה קדוש - חסידיש.mp3",
-"size": 4995832,
+"size": 4995860,
 "ext": "bin",
 "enc": 1,
 "id": 5193,
 "repo": "shiurim-a59",
-"path": "22/5193.bin"
+"path": "22/5193.bin",
+"dur": 312,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ודבריו - אברהם פריד.mp3",
-"size": 7634569,
+"size": 7634597,
 "ext": "bin",
 "enc": 1,
 "id": 5194,
 "repo": "shiurim-a59",
-"path": "22/5194.bin"
+"path": "22/5194.bin",
+"dur": 477,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\והכן פרנסתנו - מרדכי בן דוד.mp3",
-"size": 5516427,
+"size": 5516455,
 "ext": "bin",
 "enc": 1,
 "id": 5195,
 "repo": "shiurim-a59",
-"path": "22/5195.bin"
+"path": "22/5195.bin",
+"dur": 339,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\והרווח לנו - מרדכי בן דוד.mp3",
-"size": 4698240,
+"size": 4698268,
 "ext": "bin",
 "enc": 1,
 "id": 5196,
 "repo": "shiurim-a59",
-"path": "22/5196.bin"
+"path": "22/5196.bin",
+"dur": 294,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\והריני מכוון - מיכאל שטרייכר.mp3",
-"size": 5150597,
+"size": 5150625,
 "ext": "bin",
 "enc": 1,
 "id": 5197,
 "repo": "shiurim-a59",
-"path": "22/5197.bin"
+"path": "22/5197.bin",
+"dur": 322,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\וזכור לנו - איזיק האוניג.mp3",
-"size": 7370560,
+"size": 7370588,
 "ext": "bin",
 "enc": 1,
 "id": 5198,
 "repo": "shiurim-a59",
-"path": "22/5198.bin"
+"path": "22/5198.bin",
+"dur": 461,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\וזכיני לגדל - שלמה כהן.mp3",
-"size": 3398829,
+"size": 3398857,
 "ext": "bin",
 "enc": 1,
 "id": 5199,
 "repo": "shiurim-a59",
-"path": "22/5199.bin"
+"path": "22/5199.bin",
+"dur": 193,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\וזכני - אברהם פריד.mp3",
-"size": 5590101,
+"size": 5590129,
 "ext": "bin",
 "enc": 1,
 "id": 5200,
 "repo": "shiurim-a59",
-"path": "22/5200.bin"
+"path": "22/5200.bin",
+"dur": 349,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ויהי בנסוע - שלומי דאסקל.mp3",
-"size": 11932312,
+"size": 11932340,
 "ext": "bin",
 "enc": 1,
 "id": 5201,
 "repo": "shiurim-a59",
-"path": "22/5201.bin"
+"path": "22/5201.bin",
+"dur": 295,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ויהי נועם - מוטי שטיינמץ.mp3",
-"size": 14723246,
+"size": 14723274,
 "ext": "bin",
 "enc": 1,
 "id": 5202,
 "repo": "shiurim-a59",
-"path": "22/5202.bin"
+"path": "22/5202.bin",
+"dur": 357,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\וכולם - מרדכי בן דוד.mp3",
-"size": 3376820,
+"size": 3376848,
 "ext": "bin",
 "enc": 1,
 "id": 5203,
 "repo": "shiurim-a59",
-"path": "22/5203.bin"
+"path": "22/5203.bin",
+"dur": 211,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\וכולם - שלמה קרליבך.mp3",
-"size": 2592967,
+"size": 2592995,
 "ext": "bin",
 "enc": 1,
 "id": 5204,
 "repo": "shiurim-a59",
-"path": "22/5204.bin"
+"path": "22/5204.bin",
+"dur": 162,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\וכשם-כנשר - משה גולדמן.mp3",
-"size": 7425855,
+"size": 7425883,
 "ext": "bin",
 "enc": 1,
 "id": 5205,
 "repo": "shiurim-a59",
-"path": "22/5205.bin"
+"path": "22/5205.bin",
+"dur": 464,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ומחליף את הזמנים - מיכאל שטרייכר ומקהלת הילדים ישורון.mp3",
-"size": 4731008,
+"size": 4731036,
 "ext": "bin",
 "enc": 1,
 "id": 5206,
 "repo": "shiurim-a59",
-"path": "22/5206.bin"
+"path": "22/5206.bin",
+"dur": 296,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ומשעבדים - שמילו רוזנברג.mp3",
-"size": 4005888,
+"size": 4005916,
 "ext": "bin",
 "enc": 1,
 "id": 5207,
 "repo": "shiurim-a59",
-"path": "22/5207.bin"
+"path": "22/5207.bin",
+"dur": 334,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ונא אל תצריכינו - יעקב שוואקי.mp3",
-"size": 4721266,
+"size": 4721294,
 "ext": "bin",
 "enc": 1,
 "id": 5208,
 "repo": "shiurim-a59",
-"path": "22/5208.bin"
+"path": "22/5208.bin",
+"dur": 393,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ועתה - משה גולדמן.mp3",
-"size": 7856004,
+"size": 7856032,
 "ext": "bin",
 "enc": 1,
 "id": 5209,
 "repo": "shiurim-a59",
-"path": "22/5209.bin"
+"path": "22/5209.bin",
+"dur": 491,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\ושיר אערך לך - גלעד פוטולסקי ותזמורת שלהבת.mp3",
-"size": 11508316,
+"size": 11508344,
 "ext": "bin",
 "enc": 1,
 "id": 5210,
 "repo": "shiurim-a59",
-"path": "22/5210.bin"
+"path": "22/5210.bin",
+"dur": 288,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\זכור - אברהם פריד.mp3",
-"size": 21082375,
+"size": 21082403,
 "ext": "bin",
 "enc": 1,
 "id": 5211,
 "repo": "shiurim-a59",
-"path": "22/5211.bin"
+"path": "22/5211.bin",
+"dur": 497,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\זכור דבר - דוד ורדיגר.mp3",
-"size": 4962129,
+"size": 4962157,
 "ext": "bin",
 "enc": 1,
 "id": 5212,
 "repo": "shiurim-a59",
-"path": "22/5212.bin"
+"path": "22/5212.bin",
+"dur": 307,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\זעקתי - פרחי מיאמי.mp3",
-"size": 6572703,
+"size": 6572731,
 "ext": "bin",
 "enc": 1,
 "id": 5213,
 "repo": "shiurim-a59",
-"path": "22/5213.bin"
+"path": "22/5213.bin",
+"dur": 407,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\חמדת כל ישראל - נפתלי קמפה ויוסי גרין.mp3",
-"size": 9424358,
+"size": 9424386,
 "ext": "bin",
 "enc": 1,
 "id": 5214,
 "repo": "shiurim-a59",
-"path": "22/5214.bin"
+"path": "22/5214.bin",
+"dur": 230,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\חסד ואמת - דדי גראוכר.mp3",
-"size": 5748736,
+"size": 5748764,
 "ext": "bin",
 "enc": 1,
 "id": 5215,
 "repo": "shiurim-a59",
-"path": "22/5215.bin"
+"path": "22/5215.bin",
+"dur": 359,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\חסד ומשפט - אברהם פריד.mp3",
-"size": 13901235,
+"size": 13901263,
 "ext": "bin",
 "enc": 1,
 "id": 5216,
 "repo": "shiurim-a59",
-"path": "22/5216.bin"
+"path": "22/5216.bin",
+"dur": 334,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\חצות - פרחי מיאמי.MP3",
-"size": 4225946,
+"size": 4225974,
 "ext": "bin",
 "enc": 1,
 "id": 5217,
 "repo": "shiurim-a59",
-"path": "22/5217.bin"
+"path": "22/5217.bin",
+"dur": 261,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\טוב להודות - אברומי פלאם.mp3",
-"size": 6769650,
+"size": 6769678,
 "ext": "bin",
 "enc": 1,
 "id": 5218,
 "repo": "shiurim-a59",
-"path": "22/5218.bin"
+"path": "22/5218.bin",
+"dur": 423,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\טוב להודות - מרדכי בן דוד.mp3",
@@ -65245,8 +65467,9 @@
 "cleaned": true
 },
 "shiurim-a59": {
-"created": false,
-"pages": false
+"created": true,
+"pages": true,
+"cleaned": true
 },
 "shiurim-a60": {
 "created": false,
