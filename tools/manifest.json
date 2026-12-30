@@ -60169,723 +60169,963 @@
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\שפכי כמים - שלמה קרליבך.mp3",
-"size": 7665670,
+"size": 7665698,
 "ext": "bin",
 "enc": 1,
 "id": 5365,
 "repo": "shiurim-a62",
-"path": "22/5365.bin"
+"path": "22/5365.bin",
+"dur": 319,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\שפכי כמים ליבך - חיים ישראל.mp3",
-"size": 11821588,
+"size": 11821616,
 "ext": "bin",
 "enc": 1,
 "id": 5366,
 "repo": "shiurim-a62",
-"path": "22/5366.bin"
+"path": "22/5366.bin",
+"dur": 293,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\תולדות אברהם יצחק - אילן אילן.mp3",
-"size": 19257929,
+"size": 19257957,
 "ext": "bin",
 "enc": 1,
 "id": 5367,
 "repo": "shiurim-a62",
-"path": "22/5367.bin"
+"path": "22/5367.bin",
+"dur": 481,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\תחת גפן - אבי נקש ומנגי ג_רופי.mp3",
-"size": 12677596,
+"size": 12677624,
 "ext": "bin",
 "enc": 1,
 "id": 5368,
 "repo": "shiurim-a62",
-"path": "22/5368.bin"
+"path": "22/5368.bin",
+"dur": 317,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\תן לי ברכה והצלחה - יוסי גרין ושלמה שמחה.mp3",
-"size": 6980725,
+"size": 6980753,
 "ext": "bin",
 "enc": 1,
 "id": 5369,
 "repo": "shiurim-a62",
-"path": "22/5369.bin"
+"path": "22/5369.bin",
+"dur": 173,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\תנה בני - מוטי שטיינמץ.mp3",
-"size": 15885176,
+"size": 15885204,
 "ext": "bin",
 "enc": 1,
 "id": 5370,
 "repo": "shiurim-a62",
-"path": "22/5370.bin"
+"path": "22/5370.bin",
+"dur": 386,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\תניא - אברהם פריד.mp3",
-"size": 5968856,
+"size": 5968884,
 "ext": "bin",
 "enc": 1,
 "id": 5371,
 "repo": "shiurim-a62",
-"path": "22/5371.bin"
+"path": "22/5371.bin",
+"dur": 373,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\תפילה לפרנסה - מיכאל שטרייכר.mp3",
-"size": 8493852,
+"size": 8493880,
 "ext": "bin",
 "enc": 1,
 "id": 5372,
 "repo": "shiurim-a62",
-"path": "22/5372.bin"
+"path": "22/5372.bin",
+"dur": 531,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\תפילת השל_ה - יעקב שוואקי.mp3",
-"size": 14742990,
+"size": 14743018,
 "ext": "bin",
 "enc": 1,
 "id": 5373,
 "repo": "shiurim-a62",
-"path": "22/5373.bin"
+"path": "22/5373.bin",
+"dur": 362,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\תפילת חנה  - נפתלי קמפה.mp3",
-"size": 9790083,
+"size": 9790111,
 "ext": "bin",
 "enc": 1,
 "id": 5374,
 "repo": "shiurim-a62",
-"path": "22/5374.bin"
+"path": "22/5374.bin",
+"dur": 202,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פרק השקטים\\תפלה לעני - מרדכי בן דוד.mp3",
-"size": 5214336,
+"size": 5214364,
 "ext": "bin",
 "enc": 1,
 "id": 5375,
 "repo": "shiurim-a62",
-"path": "22/5375.bin"
+"path": "22/5375.bin",
+"dur": 326,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\01 שמעתי.mp3",
-"size": 4833262,
+"size": 4833290,
 "ext": "bin",
 "enc": 1,
 "id": 5376,
 "repo": "shiurim-a62",
-"path": "22/5376.bin"
+"path": "22/5376.bin",
+"dur": 399,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\03 תורה .mp3",
-"size": 4907881,
+"size": 4907909,
 "ext": "bin",
 "enc": 1,
 "id": 5377,
 "repo": "shiurim-a62",
-"path": "22/5377.bin"
+"path": "22/5377.bin",
+"dur": 304,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\06 תנא דבי -אייזיק האניג.mp3",
-"size": 6649554,
+"size": 6649582,
 "ext": "bin",
 "enc": 1,
 "id": 5378,
 "repo": "shiurim-a62",
-"path": "22/5378.bin"
+"path": "22/5378.bin",
+"dur": 407,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\07 תורת ה_ תמימה.mp3",
-"size": 1847692,
+"size": 1847720,
 "ext": "bin",
 "enc": 1,
 "id": 5379,
 "repo": "shiurim-a62",
-"path": "22/5379.bin"
+"path": "22/5379.bin",
+"dur": 110,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אבינו אב הרחמן - חיים בנט.mp3",
-"size": 4968669,
+"size": 4968697,
 "ext": "bin",
 "enc": 1,
 "id": 5380,
 "repo": "shiurim-a62",
-"path": "22/5380.bin"
+"path": "22/5380.bin",
+"dur": 306,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אור החיים - ישי ריבו.mp3",
-"size": 7086441,
+"size": 7086469,
 "ext": "bin",
 "enc": 1,
 "id": 5381,
 "repo": "shiurim-a62",
-"path": "22/5381.bin"
+"path": "22/5381.bin",
+"dur": 170,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אורייתא - שלמה כהן.mp3",
-"size": 7332803,
+"size": 7332831,
 "ext": "bin",
 "enc": 1,
 "id": 5382,
 "repo": "shiurim-a62",
-"path": "22/5382.bin"
+"path": "22/5382.bin",
+"dur": 295,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אחת שאלתי - אברהם פריד.mp3",
-"size": 5653861,
+"size": 5653889,
 "ext": "bin",
 "enc": 1,
 "id": 5383,
 "repo": "shiurim-a62",
-"path": "22/5383.bin"
+"path": "22/5383.bin",
+"dur": 353,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אחת שאלתי - המשוררים.mp3",
-"size": 3957621,
+"size": 3957649,
 "ext": "bin",
 "enc": 1,
 "id": 5384,
 "repo": "shiurim-a62",
-"path": "22/5384.bin"
+"path": "22/5384.bin",
+"dur": 247,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אחת שאלתי - מיכאל שטרייכר.mp3",
-"size": 5076994,
+"size": 5077022,
 "ext": "bin",
 "enc": 1,
 "id": 5385,
 "repo": "shiurim-a62",
-"path": "22/5385.bin"
+"path": "22/5385.bin",
+"dur": 314,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אחת שאלתי - מרדכי בן דוד.mp3",
-"size": 3166137,
+"size": 3166165,
 "ext": "bin",
 "enc": 1,
 "id": 5386,
 "repo": "shiurim-a62",
-"path": "22/5386.bin"
+"path": "22/5386.bin",
+"dur": 192,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אחת שאלתי - משפחת רזאל.mp3",
-"size": 1052323,
+"size": 1052351,
 "ext": "bin",
 "enc": 1,
 "id": 5387,
 "repo": "shiurim-a62",
-"path": "22/5387.bin"
+"path": "22/5387.bin",
+"dur": 263,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אחת שאלתי - פרחי מיאמי.mp3",
-"size": 7782945,
+"size": 7782973,
 "ext": "bin",
 "enc": 1,
 "id": 5388,
 "repo": "shiurim-a62",
-"path": "22/5388.bin"
+"path": "22/5388.bin",
+"dur": 324,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אחת שאלתי - צליל וזמר.mp3",
-"size": 7912330,
+"size": 7912358,
 "ext": "bin",
 "enc": 1,
 "id": 5389,
 "repo": "shiurim-a62",
-"path": "22/5389.bin"
+"path": "22/5389.bin",
+"dur": 491,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אחת שאלתי - שלומי דקס.mp3",
-"size": 5464783,
+"size": 5464811,
 "ext": "bin",
 "enc": 1,
 "id": 5390,
 "repo": "shiurim-a62",
-"path": "22/5390.bin"
+"path": "22/5390.bin",
+"dur": 342,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אחת שאלתי - שמואל ברזילי.mp3",
-"size": 4882021,
+"size": 4882049,
 "ext": "bin",
 "enc": 1,
 "id": 5391,
 "repo": "shiurim-a62",
-"path": "22/5391.bin"
+"path": "22/5391.bin",
+"dur": 303,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אחת שאלתי מאת השם - מרדכי בן דוד.mp3",
-"size": 4172618,
+"size": 4172646,
 "ext": "bin",
 "enc": 1,
 "id": 5392,
 "repo": "shiurim-a62",
-"path": "22/5392.bin"
+"path": "22/5392.bin",
+"dur": 207,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אנו משכימים - שלמה כהן.mp3",
-"size": 6940339,
+"size": 6940367,
 "ext": "bin",
 "enc": 1,
 "id": 5393,
 "repo": "shiurim-a62",
-"path": "22/5393.bin"
+"path": "22/5393.bin",
+"dur": 278,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אני הולך בשמחה - מנדי וורדיגר.mp3",
-"size": 4613937,
+"size": 4613965,
 "ext": "bin",
 "enc": 1,
 "id": 5394,
 "repo": "shiurim-a62",
-"path": "22/5394.bin"
+"path": "22/5394.bin",
+"dur": 288,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אני מאמין - האחים ברונר.mp3",
-"size": 4997621,
+"size": 4997649,
 "ext": "bin",
 "enc": 1,
 "id": 5395,
 "repo": "shiurim-a62",
-"path": "22/5395.bin"
+"path": "22/5395.bin",
+"dur": 312,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אקדמות - יואלי גרינפלד.mp3",
-"size": 6446876,
+"size": 6446904,
 "ext": "bin",
 "enc": 1,
 "id": 5396,
 "repo": "shiurim-a62",
-"path": "22/5396.bin"
+"path": "22/5396.bin",
+"dur": 261,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אקדמות מילין - אברהם פריד.mp3",
-"size": 4092568,
+"size": 4092596,
 "ext": "bin",
 "enc": 1,
 "id": 5397,
 "repo": "shiurim-a62",
-"path": "22/5397.bin"
+"path": "22/5397.bin",
+"dur": 102,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אשורר שירה - יוסי ניאזוף.mp3",
-"size": 3249343,
+"size": 3249371,
 "ext": "bin",
 "enc": 1,
 "id": 5398,
 "repo": "shiurim-a62",
-"path": "22/5398.bin"
+"path": "22/5398.bin",
+"dur": 203,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אשרי האיש - מרדכי בן דוד.mp3",
-"size": 9250144,
+"size": 9250172,
 "ext": "bin",
 "enc": 1,
 "id": 5399,
 "repo": "shiurim-a62",
-"path": "22/5399.bin"
+"path": "22/5399.bin",
+"dur": 231,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אשרי מי - בעזלא.mp3",
-"size": 3447370,
+"size": 3447398,
 "ext": "bin",
 "enc": 1,
 "id": 5400,
 "repo": "shiurim-a62",
-"path": "22/5400.bin"
+"path": "22/5400.bin",
+"dur": 212,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אשרי תלמיד חכם - אברהם פריד ונפתלי קמפה.mp3",
-"size": 6355293,
+"size": 6355321,
 "ext": "bin",
 "enc": 1,
 "id": 5401,
 "repo": "shiurim-a62",
-"path": "22/5401.bin"
+"path": "22/5401.bin",
+"dur": 257,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אשריכם - ירמיה דמן.mp3",
-"size": 7947657,
+"size": 7947685,
 "ext": "bin",
 "enc": 1,
 "id": 5402,
 "repo": "shiurim-a62",
-"path": "22/5402.bin"
+"path": "22/5402.bin",
+"dur": 496,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\אשרינו - ברוך לוין ושמחה ליינר.mp3",
-"size": 13549516,
+"size": 13549544,
 "ext": "bin",
 "enc": 1,
 "id": 5403,
 "repo": "shiurim-a62",
-"path": "22/5403.bin"
+"path": "22/5403.bin",
+"dur": 336,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\בזכות התורה - מוטי שטיינמיץ.mp3",
-"size": 11882288,
+"size": 11882316,
 "ext": "bin",
 "enc": 1,
 "id": 5404,
 "repo": "shiurim-a62",
-"path": "22/5404.bin"
+"path": "22/5404.bin",
+"dur": 297,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\בן בג בג - יעקב שוואקי.mp3",
-"size": 4384478,
+"size": 4384506,
 "ext": "bin",
 "enc": 1,
 "id": 5405,
 "repo": "shiurim-a62",
-"path": "22/5405.bin"
+"path": "22/5405.bin",
+"dur": 274,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\בן בג בג - מיכאל ודוד שטרייכר.mp3",
-"size": 5070349,
+"size": 5070377,
 "ext": "bin",
 "enc": 1,
 "id": 5406,
 "repo": "shiurim-a62",
-"path": "22/5406.bin"
+"path": "22/5406.bin",
+"dur": 317,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\בעבור אבותינו - נפתלי קמפה.mp3",
-"size": 15111756,
+"size": 15111784,
 "ext": "bin",
 "enc": 1,
 "id": 5407,
 "repo": "shiurim-a62",
-"path": "22/5407.bin"
+"path": "22/5407.bin",
+"dur": 335,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ברוך הוא - עממי.mp3",
-"size": 1412807,
+"size": 1412835,
 "ext": "bin",
 "enc": 1,
 "id": 5408,
 "repo": "shiurim-a62",
-"path": "22/5408.bin"
+"path": "22/5408.bin",
+"dur": 71,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ברוך הוא אלוקינו - אברהם פריד.mp3",
-"size": 4513038,
+"size": 4513066,
 "ext": "bin",
 "enc": 1,
 "id": 5409,
 "repo": "shiurim-a62",
-"path": "22/5409.bin"
+"path": "22/5409.bin",
+"dur": 282,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\גל עיני - יהודה דים.mp3",
-"size": 4210486,
+"size": 4210514,
 "ext": "bin",
 "enc": 1,
 "id": 5410,
 "repo": "shiurim-a62",
-"path": "22/5410.bin"
+"path": "22/5410.bin",
+"dur": 263,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\דף גמרא - הישיבישער - יהודה דים.wma",
-"size": 4445821,
+"size": 6621172,
 "ext": "bin",
 "enc": 1,
 "id": 5411,
 "repo": "shiurim-a62",
-"path": "22/5411.bin"
+"path": "22/5411.bin",
+"dur": 276,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\דף גמרא - יהודה דים.mp3",
-"size": 3009072,
+"size": 3009100,
 "ext": "bin",
 "enc": 1,
 "id": 5412,
 "repo": "shiurim-a62",
-"path": "22/5412.bin"
+"path": "22/5412.bin",
+"dur": 188,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\דף גמרא בכל יום - מנדי וורדיגר.mp3",
-"size": 7069992,
+"size": 7070020,
 "ext": "bin",
 "enc": 1,
 "id": 5413,
 "repo": "shiurim-a62",
-"path": "22/5413.bin"
+"path": "22/5413.bin",
+"dur": 442,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הדרן עלך - אברימי רוט.mp3",
-"size": 8559630,
+"size": 8559658,
 "ext": "bin",
 "enc": 1,
 "id": 5414,
 "repo": "shiurim-a62",
-"path": "22/5414.bin"
+"path": "22/5414.bin",
+"dur": 357,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הדרן עלך - בערי וועבער.mp3",
-"size": 3716630,
+"size": 3716658,
 "ext": "bin",
 "enc": 1,
 "id": 5415,
 "repo": "shiurim-a62",
-"path": "22/5415.bin"
+"path": "22/5415.bin",
+"dur": 232,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הדרן עלך-בערי וועבער.mp3",
-"size": 3716630,
+"size": 3716658,
 "ext": "bin",
 "enc": 1,
 "id": 5416,
 "repo": "shiurim-a62",
-"path": "22/5416.bin"
+"path": "22/5416.bin",
+"dur": 232,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הוא יפתח - אברהם רוזנבלום.mp3",
-"size": 4320376,
+"size": 4320404,
 "ext": "bin",
 "enc": 1,
 "id": 5417,
 "repo": "shiurim-a62",
-"path": "22/5417.bin"
+"path": "22/5417.bin",
+"dur": 108,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הוא יפתח - מרדכי בן דוד.mp3",
-"size": 4002881,
+"size": 4002909,
 "ext": "bin",
 "enc": 1,
 "id": 5418,
 "repo": "shiurim-a62",
-"path": "22/5418.bin"
+"path": "22/5418.bin",
+"dur": 250,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הוא יפתח בתורת - מיקי רוזנבאום.mp3",
-"size": 4556620,
+"size": 4556648,
 "ext": "bin",
 "enc": 1,
 "id": 5419,
 "repo": "shiurim-a62",
-"path": "22/5419.bin"
+"path": "22/5419.bin",
+"dur": 284,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הוא יפתח לבינו - יעקב שוואקי.mp3",
-"size": 3965740,
+"size": 3965768,
 "ext": "bin",
 "enc": 1,
 "id": 5420,
 "repo": "shiurim-a62",
-"path": "22/5420.bin"
+"path": "22/5420.bin",
+"dur": 247,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\המלאך - אלי הרצליך.mp3",
-"size": 13651143,
+"size": 13651171,
 "ext": "bin",
 "enc": 1,
 "id": 5421,
 "repo": "shiurim-a62",
-"path": "22/5421.bin"
+"path": "22/5421.bin",
+"dur": 339,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\המלמד - יעקב שוואקי.mp3",
-"size": 2019201,
+"size": 2019229,
 "ext": "bin",
 "enc": 1,
 "id": 5422,
 "repo": "shiurim-a62",
-"path": "22/5422.bin"
+"path": "22/5422.bin",
+"dur": 125,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הנה - יעקב שוואקי.mp3",
-"size": 3453996,
+"size": 3454024,
 "ext": "bin",
 "enc": 1,
 "id": 5423,
 "repo": "shiurim-a62",
-"path": "22/5423.bin"
+"path": "22/5423.bin",
+"dur": 284,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הנה ימים - מרדכי בן דוד.mp3",
-"size": 3009073,
+"size": 3009101,
 "ext": "bin",
 "enc": 1,
 "id": 5424,
 "repo": "shiurim-a62",
-"path": "22/5424.bin"
+"path": "22/5424.bin",
+"dur": 250,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הנה ימים באים - דדי גראוכר.mp3",
-"size": 6744175,
+"size": 6744203,
 "ext": "bin",
 "enc": 1,
 "id": 5425,
 "repo": "shiurim-a62",
-"path": "22/5425.bin"
+"path": "22/5425.bin",
+"dur": 420,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הנה ימים באים - מרדכי בן דוד.mp3",
-"size": 5867013,
+"size": 5867041,
 "ext": "bin",
 "enc": 1,
 "id": 5426,
 "repo": "shiurim-a62",
-"path": "22/5426.bin"
+"path": "22/5426.bin",
+"dur": 366,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הנה ימים באים - שלמה קרליבך.mp3",
-"size": 6730941,
+"size": 6730969,
 "ext": "bin",
 "enc": 1,
 "id": 5427,
 "repo": "shiurim-a62",
-"path": "22/5427.bin"
+"path": "22/5427.bin",
+"dur": 280,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\הקפות - אברהם פריד.mp3",
-"size": 5131580,
+"size": 5131608,
 "ext": "bin",
 "enc": 1,
 "id": 5428,
 "repo": "shiurim-a62",
-"path": "22/5428.bin"
+"path": "22/5428.bin",
+"dur": 317,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\התורה והאומות - אברהם פריד.mp3",
-"size": 5589330,
+"size": 5589358,
 "ext": "bin",
 "enc": 1,
 "id": 5429,
 "repo": "shiurim-a62",
-"path": "22/5429.bin"
+"path": "22/5429.bin",
+"dur": 465,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ובאו כולם - חסידיש.mp3",
-"size": 4023241,
+"size": 4023269,
 "ext": "bin",
 "enc": 1,
 "id": 5430,
 "repo": "shiurim-a62",
-"path": "22/5430.bin"
+"path": "22/5430.bin",
+"dur": 251,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ובאו כולם - מרדכי בן דוד.mp3",
-"size": 8845357,
+"size": 8845385,
 "ext": "bin",
 "enc": 1,
 "id": 5431,
 "repo": "shiurim-a62",
-"path": "22/5431.bin"
+"path": "22/5431.bin",
+"dur": 552,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ובאו כולם - נעשה ונשמע - יוסי גרין.mp3",
-"size": 4283690,
+"size": 4283718,
 "ext": "bin",
 "enc": 1,
 "id": 5432,
 "repo": "shiurim-a62",
-"path": "22/5432.bin"
+"path": "22/5432.bin",
+"dur": 267,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ובאו כולם - נעשה ונשמע - מענדי וויס.mp3",
-"size": 5774721,
+"size": 5774749,
 "ext": "bin",
 "enc": 1,
 "id": 5433,
 "repo": "shiurim-a62",
-"path": "22/5433.bin"
+"path": "22/5433.bin",
+"dur": 231,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ובאו כולם - נעשה ונשמע- מענדי וויס.mp3",
-"size": 5774721,
+"size": 5774749,
 "ext": "bin",
 "enc": 1,
 "id": 5434,
 "repo": "shiurim-a62",
-"path": "22/5434.bin"
+"path": "22/5434.bin",
+"dur": 231,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ובתורה אתה עמל - אלי הרצליך.mp3",
-"size": 3430929,
+"size": 3430957,
 "ext": "bin",
 "enc": 1,
 "id": 5435,
 "repo": "shiurim-a62",
-"path": "22/5435.bin"
+"path": "22/5435.bin",
+"dur": 211,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ודע - לא עליך - מרדכי בן דוד.mp3",
-"size": 5822173,
+"size": 5822201,
 "ext": "bin",
 "enc": 1,
 "id": 5436,
 "repo": "shiurim-a62",
-"path": "22/5436.bin"
+"path": "22/5436.bin",
+"dur": 363,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\והאר עינינו - שלמה קרליבך.mp3",
-"size": 3033803,
+"size": 3033831,
 "ext": "bin",
 "enc": 1,
 "id": 5437,
 "repo": "shiurim-a62",
-"path": "22/5437.bin"
+"path": "22/5437.bin",
+"dur": 217,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\והיה כעץ שתול - אלי פרידמן.mp3",
-"size": 5042270,
+"size": 5042298,
 "ext": "bin",
 "enc": 1,
 "id": 5438,
 "repo": "shiurim-a62",
-"path": "22/5438.bin"
+"path": "22/5438.bin",
+"dur": 208,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\והערב - מרדכי בן דוד.mp3",
-"size": 6129040,
+"size": 6129068,
 "ext": "bin",
 "enc": 1,
 "id": 5439,
 "repo": "shiurim-a62",
-"path": "22/5439.bin"
+"path": "22/5439.bin",
+"dur": 383,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\והערב נא - יעקב שוואקי.mp3",
-"size": 6343916,
+"size": 6343944,
 "ext": "bin",
 "enc": 1,
 "id": 5440,
 "repo": "shiurim-a62",
-"path": "22/5440.bin"
+"path": "22/5440.bin",
+"dur": 396,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\והערב נא - לחיים טיש.mp3",
-"size": 3776308,
+"size": 3776336,
 "ext": "bin",
 "enc": 1,
 "id": 5441,
 "repo": "shiurim-a62",
-"path": "22/5441.bin"
+"path": "22/5441.bin",
+"dur": 231,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\וזאת התורה - ישי שלר.mp3",
-"size": 9503006,
+"size": 9503034,
 "ext": "bin",
 "enc": 1,
 "id": 5442,
 "repo": "shiurim-a62",
-"path": "22/5442.bin"
+"path": "22/5442.bin",
+"dur": 339,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ויענו - סוקי ברי.mp3",
-"size": 1305359,
+"size": 1305387,
 "ext": "bin",
 "enc": 1,
 "id": 5443,
 "repo": "shiurim-a62",
-"path": "22/5443.bin"
+"path": "22/5443.bin",
+"dur": 81,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ומתקדש - מוטי שטיינמץ.mp3",
-"size": 4023744,
+"size": 4023772,
 "ext": "bin",
 "enc": 1,
 "id": 5444,
 "repo": "shiurim-a62",
-"path": "22/5444.bin"
+"path": "22/5444.bin",
+"dur": 243,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - שירי תורה\\ונהיה - המלמד - יעקב שוואקי.mp3",
@@ -65920,8 +66160,9 @@
 "cleaned": true
 },
 "shiurim-a62": {
-"created": false,
-"pages": false
+"created": true,
+"pages": true,
+"cleaned": true
 },
 "shiurim-a63": {
 "created": false,
