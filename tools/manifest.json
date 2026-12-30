@@ -55741,678 +55741,903 @@
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שקעה חמה - שלמה יהודה רכניץ ומשה מנדלוביץ.mp3",
-"size": 16240464,
+"size": 16240492,
 "ext": "bin",
 "enc": 1,
 "id": 4996,
 "repo": "shiurim-a57",
-"path": "22/4996.bin"
+"path": "22/4996.bin",
+"dur": 402,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שר ישראל שר התורה - איציק ואבישי אשל.wma",
-"size": 4445614,
+"size": 6624307,
 "ext": "bin",
 "enc": 1,
 "id": 4997,
 "repo": "shiurim-a57",
-"path": "22/4997.bin"
+"path": "22/4997.bin",
+"dur": 276,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\תדליק את האש - מאיר חג_בי.mp3",
-"size": 9487175,
+"size": 9487203,
 "ext": "bin",
 "enc": 1,
 "id": 4998,
 "repo": "shiurim-a57",
-"path": "22/4998.bin"
+"path": "22/4998.bin",
+"dur": 234,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\תודה לך קלי - בני פרידמן.mp3",
-"size": 11410772,
+"size": 11410800,
 "ext": "bin",
 "enc": 1,
 "id": 4999,
 "repo": "shiurim-a57",
-"path": "22/4999.bin"
+"path": "22/4999.bin",
+"dur": 275,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\תודה על הבית - יניב בן משיח.mp3",
-"size": 10926094,
+"size": 10926122,
 "ext": "bin",
 "enc": 1,
 "id": 5000,
 "repo": "shiurim-a57",
-"path": "22/5000.bin"
+"path": "22/5000.bin",
+"dur": 454,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\תוכו רצוף אהבה - ישי ריבו.mp3",
-"size": 11807842,
+"size": 11807870,
 "ext": "bin",
 "enc": 1,
 "id": 5001,
 "repo": "shiurim-a57",
-"path": "22/5001.bin"
+"path": "22/5001.bin",
+"dur": 287,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\תחזור הביתה - משה קליין.mp3",
-"size": 7375057,
+"size": 7375085,
 "ext": "bin",
 "enc": 1,
 "id": 5002,
 "repo": "shiurim-a57",
-"path": "22/5002.bin"
+"path": "22/5002.bin",
+"dur": 179,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\תחיית המתים - אברהם פריד.mp3",
-"size": 2710841,
+"size": 2710869,
 "ext": "bin",
 "enc": 1,
 "id": 5003,
 "repo": "shiurim-a57",
-"path": "22/5003.bin"
+"path": "22/5003.bin",
+"dur": 169,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\תינוק של אבא - יהודה דים.mp3",
-"size": 4116032,
+"size": 4116060,
 "ext": "bin",
 "enc": 1,
 "id": 5004,
 "repo": "shiurim-a57",
-"path": "22/5004.bin"
+"path": "22/5004.bin",
+"dur": 255,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\תפילת הילדה - ישראל פרנס.mp3",
-"size": 5266748,
+"size": 5266776,
 "ext": "bin",
 "enc": 1,
 "id": 5005,
 "repo": "shiurim-a57",
-"path": "22/5005.bin"
+"path": "22/5005.bin",
+"dur": 329,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\תפילתו של ילד - אלי פרידמן.mp3",
-"size": 10926094,
+"size": 10926122,
 "ext": "bin",
 "enc": 1,
 "id": 5006,
 "repo": "shiurim-a57",
-"path": "22/5006.bin"
+"path": "22/5006.bin",
+"dur": 454,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\אביכם שבשמים - אהרלה סמט.mp3",
-"size": 9377256,
+"size": 9377284,
 "ext": "bin",
 "enc": 1,
 "id": 5007,
 "repo": "shiurim-a57",
-"path": "22/5007.bin"
+"path": "22/5007.bin",
+"dur": 234,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\אמר רבי עקיבא - מרדכי בן דוד.mp3",
-"size": 5928734,
+"size": 5928762,
 "ext": "bin",
 "enc": 1,
 "id": 5008,
 "repo": "shiurim-a57",
-"path": "22/5008.bin"
+"path": "22/5008.bin",
+"dur": 244,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\אשרינו מה טוב חלקנו - מעמד ההדלקה.mp3",
-"size": 16846873,
+"size": 16846901,
 "ext": "bin",
 "enc": 1,
 "id": 5009,
 "repo": "shiurim-a57",
-"path": "22/5009.bin"
+"path": "22/5009.bin",
+"dur": 700,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\במירון שם רבי שמעון - יעקב שוואקי.mp3",
-"size": 2424000,
+"size": 2424028,
 "ext": "bin",
 "enc": 1,
 "id": 5010,
 "repo": "shiurim-a57",
-"path": "22/5010.bin"
+"path": "22/5010.bin",
+"dur": 61,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\בר יוחאי - יידל וורדיגר.mp3",
-"size": 4328999,
+"size": 4329027,
 "ext": "bin",
 "enc": 1,
 "id": 5011,
 "repo": "shiurim-a57",
-"path": "22/5011.bin"
+"path": "22/5011.bin",
+"dur": 271,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\בר יוחאי יסוד עולם - ארמונד סוסנה.mp3",
-"size": 3301425,
+"size": 3301453,
 "ext": "bin",
 "enc": 1,
 "id": 5012,
 "repo": "shiurim-a57",
-"path": "22/5012.bin"
+"path": "22/5012.bin",
+"dur": 206,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\בר יוחאי נמשחת אשריך - מעמד ההדלקה.mp3",
-"size": 10686489,
+"size": 10686517,
 "ext": "bin",
 "enc": 1,
 "id": 5013,
 "repo": "shiurim-a57",
-"path": "22/5013.bin"
+"path": "22/5013.bin",
+"dur": 445,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\ואמרתם - מעמד ההדלקה.mp3",
-"size": 14880793,
+"size": 14880821,
 "ext": "bin",
 "enc": 1,
 "id": 5014,
 "repo": "shiurim-a57",
-"path": "22/5014.bin"
+"path": "22/5014.bin",
+"dur": 619,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\כדאי - מונה רוזנבלום שלמה כהן ואלי קליין.mp3",
-"size": 4306295,
+"size": 4306323,
 "ext": "bin",
 "enc": 1,
 "id": 5015,
 "repo": "shiurim-a57",
-"path": "22/5015.bin"
+"path": "22/5015.bin",
+"dur": 262,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\כדאי הוא רבי שמעון - מרדכי בן דוד.mp3",
-"size": 9121634,
+"size": 9121662,
 "ext": "bin",
 "enc": 1,
 "id": 5016,
 "repo": "shiurim-a57",
-"path": "22/5016.bin"
+"path": "22/5016.bin",
+"dur": 223,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\כי לא תשכח -  בערי וובר ומקהלת מלכות.mp3",
-"size": 5327027,
+"size": 5327055,
 "ext": "bin",
 "enc": 1,
 "id": 5017,
 "repo": "shiurim-a57",
-"path": "22/5017.bin"
+"path": "22/5017.bin",
+"dur": 333,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\לא ימוש מפיך - לחיים טיש.mp3",
-"size": 2621736,
+"size": 2621764,
 "ext": "bin",
 "enc": 1,
 "id": 5018,
 "repo": "shiurim-a57",
-"path": "22/5018.bin"
+"path": "22/5018.bin",
+"dur": 155,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\לכבוד התנא האלוקי - מעמד ההדלקה.mp3",
-"size": 14880793,
+"size": 14880821,
 "ext": "bin",
 "enc": 1,
 "id": 5019,
 "repo": "shiurim-a57",
-"path": "22/5019.bin"
+"path": "22/5019.bin",
+"dur": 619,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\מי שמאמין ברשבי - לחיים טיש.mp3",
-"size": 2844089,
+"size": 2844117,
 "ext": "bin",
 "enc": 1,
 "id": 5020,
 "repo": "shiurim-a57",
-"path": "22/5020.bin"
+"path": "22/5020.bin",
+"dur": 169,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לג בעומר ומירון\\סיני סיני - אהרלה סעמט.mp3",
-"size": 10155635,
+"size": 10155663,
 "ext": "bin",
 "enc": 1,
 "id": 5021,
 "repo": "shiurim-a57",
-"path": "22/5021.bin"
+"path": "22/5021.bin",
+"dur": 251,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\02 אחד מי יודע.mp3",
-"size": 1848294,
+"size": 1848322,
 "ext": "bin",
 "enc": 1,
 "id": 5022,
 "repo": "shiurim-a57",
-"path": "22/5022.bin"
+"path": "22/5022.bin",
+"dur": 110,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\02 באבוב יום ליבשה.mp3",
-"size": 9820983,
+"size": 9821011,
 "ext": "bin",
 "enc": 1,
 "id": 5023,
 "repo": "shiurim-a57",
-"path": "22/5023.bin"
+"path": "22/5023.bin",
+"dur": 576,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\02 והיא שעמדה - שולי רנד.mp3",
-"size": 8620887,
+"size": 8620915,
 "ext": "bin",
 "enc": 1,
 "id": 5024,
 "repo": "shiurim-a57",
-"path": "22/5024.bin"
+"path": "22/5024.bin",
+"dur": 215,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\02 שומרים הפקד.mp3",
-"size": 3270173,
+"size": 3270201,
 "ext": "bin",
 "enc": 1,
 "id": 5025,
 "repo": "shiurim-a57",
-"path": "22/5025.bin"
+"path": "22/5025.bin",
+"dur": 203,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\02-אדיר.mp3",
-"size": 4773677,
+"size": 4773705,
 "ext": "bin",
 "enc": 1,
 "id": 5026,
 "repo": "shiurim-a57",
-"path": "22/5026.bin"
+"path": "22/5026.bin",
+"dur": 298,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\03 לבדו הוא.mp3",
-"size": 8267633,
+"size": 8267661,
 "ext": "bin",
 "enc": 1,
 "id": 5027,
 "repo": "shiurim-a57",
-"path": "22/5027.bin"
+"path": "22/5027.bin",
+"dur": 204,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\03 עבדים.MP3",
-"size": 7139328,
+"size": 7139356,
 "ext": "bin",
 "enc": 1,
 "id": 5028,
 "repo": "shiurim-a57",
-"path": "22/5028.bin"
+"path": "22/5028.bin",
+"dur": 595,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\04 והיא שעמדה.MP3",
-"size": 4331520,
+"size": 4331548,
 "ext": "bin",
 "enc": 1,
 "id": 5029,
 "repo": "shiurim-a57",
-"path": "22/5029.bin"
+"path": "22/5029.bin",
+"dur": 361,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\04-אדיר הוא יבנה.mp3",
-"size": 4121927,
+"size": 4121955,
 "ext": "bin",
 "enc": 1,
 "id": 5030,
 "repo": "shiurim-a57",
-"path": "22/5030.bin"
+"path": "22/5030.bin",
+"dur": 342,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\04-והיא שעמדה.MP3",
-"size": 4382637,
+"size": 4382665,
 "ext": "bin",
 "enc": 1,
 "id": 5031,
 "repo": "shiurim-a57",
-"path": "22/5031.bin"
+"path": "22/5031.bin",
+"dur": 361,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\05 אדיר הוא.mp3",
-"size": 1902060,
+"size": 1902088,
 "ext": "bin",
 "enc": 1,
 "id": 5032,
 "repo": "shiurim-a57",
-"path": "22/5032.bin"
+"path": "22/5032.bin",
+"dur": 114,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\05 דיינו.MP3",
-"size": 4777280,
+"size": 4777308,
 "ext": "bin",
 "enc": 1,
 "id": 5033,
 "repo": "shiurim-a57",
-"path": "22/5033.bin"
+"path": "22/5033.bin",
+"dur": 391,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\05 השתא.mp3",
-"size": 4914213,
+"size": 4914241,
 "ext": "bin",
 "enc": 1,
 "id": 5034,
 "repo": "shiurim-a57",
-"path": "22/5034.bin"
+"path": "22/5034.bin",
+"dur": 305,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\05 יום טוב.mp3",
-"size": 8845357,
+"size": 8845385,
 "ext": "bin",
 "enc": 1,
 "id": 5035,
 "repo": "shiurim-a57",
-"path": "22/5035.bin"
+"path": "22/5035.bin",
+"dur": 552,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\06 אחד מי יודע.mp3",
-"size": 5987206,
+"size": 5987234,
 "ext": "bin",
 "enc": 1,
 "id": 5036,
 "repo": "shiurim-a57",
-"path": "22/5036.bin"
+"path": "22/5036.bin",
+"dur": 371,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\06 התיצבו.mp3",
-"size": 5708834,
+"size": 5708862,
 "ext": "bin",
 "enc": 1,
 "id": 5037,
 "repo": "shiurim-a57",
-"path": "22/5037.bin"
+"path": "22/5037.bin",
+"dur": 353,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\06 ממצרים גאלתנו.mp3",
-"size": 6203669,
+"size": 6203697,
 "ext": "bin",
 "enc": 1,
 "id": 5038,
 "repo": "shiurim-a57",
-"path": "22/5038.bin"
+"path": "22/5038.bin",
+"dur": 154,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\07 והיא שעמדה.mp3",
-"size": 5517588,
+"size": 5517616,
 "ext": "bin",
 "enc": 1,
 "id": 5039,
 "repo": "shiurim-a57",
-"path": "22/5039.bin"
+"path": "22/5039.bin",
+"dur": 344,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\09 דיינו.mp3",
-"size": 1492815,
+"size": 1492843,
 "ext": "bin",
 "enc": 1,
 "id": 5040,
 "repo": "shiurim-a57",
-"path": "22/5040.bin"
+"path": "22/5040.bin",
+"dur": 92,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\10 אדיר הוא ב.mp3",
-"size": 7997418,
+"size": 7997446,
 "ext": "bin",
 "enc": 1,
 "id": 5041,
 "repo": "shiurim-a57",
-"path": "22/5041.bin"
+"path": "22/5041.bin",
+"dur": 196,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\10 והיא שעמדה.mp3",
-"size": 4107830,
+"size": 4107858,
 "ext": "bin",
 "enc": 1,
 "id": 5042,
 "repo": "shiurim-a57",
-"path": "22/5042.bin"
+"path": "22/5042.bin",
+"dur": 257,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\11 על אחת - קרלין.wma",
-"size": 2144438,
+"size": 3163605,
 "ext": "bin",
 "enc": 1,
 "id": 5043,
 "repo": "shiurim-a57",
-"path": "22/5043.bin"
+"path": "22/5043.bin",
+"dur": 132,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\11 על אחת כמה וכמה.mp3",
-"size": 5219134,
+"size": 5219162,
 "ext": "bin",
 "enc": 1,
 "id": 5044,
 "repo": "shiurim-a57",
-"path": "22/5044.bin"
+"path": "22/5044.bin",
+"dur": 254,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\1132-יחיד נורא.mp3",
-"size": 1092025,
+"size": 1092053,
 "ext": "bin",
 "enc": 1,
 "id": 5045,
 "repo": "shiurim-a57",
-"path": "22/5045.bin"
+"path": "22/5045.bin",
+"dur": 136,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\1147-יום ליבשה.mp3",
-"size": 4841221,
+"size": 4841249,
 "ext": "bin",
 "enc": 1,
 "id": 5046,
 "repo": "shiurim-a57",
-"path": "22/5046.bin"
+"path": "22/5046.bin",
+"dur": 303,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\13-יום ליבשה.mp3",
-"size": 8287524,
+"size": 8287552,
 "ext": "bin",
 "enc": 1,
 "id": 5047,
 "repo": "shiurim-a57",
-"path": "22/5047.bin"
+"path": "22/5047.bin",
+"dur": 511,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\14 חד גדיא.mp3",
-"size": 5396385,
+"size": 5396413,
 "ext": "bin",
 "enc": 1,
 "id": 5048,
 "repo": "shiurim-a57",
-"path": "22/5048.bin"
+"path": "22/5048.bin",
+"dur": 331,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\14 לספר ביציאת מצרים.mp3",
-"size": 10574862,
+"size": 10574890,
 "ext": "bin",
 "enc": 1,
 "id": 5049,
 "repo": "shiurim-a57",
-"path": "22/5049.bin"
+"path": "22/5049.bin",
+"dur": 257,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\18 בבקעך ים סוף עממי.mp3",
-"size": 1692502,
+"size": 1692530,
 "ext": "bin",
 "enc": 1,
 "id": 5050,
 "repo": "shiurim-a57",
-"path": "22/5050.bin"
+"path": "22/5050.bin",
+"dur": 101,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\23 אדיר הוא.mp3",
-"size": 2639636,
+"size": 2639664,
 "ext": "bin",
 "enc": 1,
 "id": 5051,
 "repo": "shiurim-a57",
-"path": "22/5051.bin"
+"path": "22/5051.bin",
+"dur": 163,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\25 חד גדיא - עממי.wma",
-"size": 6363672,
+"size": 9461832,
 "ext": "bin",
 "enc": 1,
 "id": 5052,
 "repo": "shiurim-a57",
-"path": "22/5052.bin"
+"path": "22/5052.bin",
+"dur": 394,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\השתא הכא.mp3",
-"size": 9077560,
+"size": 9077588,
 "ext": "bin",
 "enc": 1,
 "id": 5053,
 "repo": "shiurim-a57",
-"path": "22/5053.bin"
+"path": "22/5053.bin",
+"dur": 225,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\והיא שעמדה.mp3",
-"size": 4167808,
+"size": 4167836,
 "ext": "bin",
 "enc": 1,
 "id": 5054,
 "repo": "shiurim-a57",
-"path": "22/5054.bin"
+"path": "22/5054.bin",
+"dur": 259,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\וספרתם לכם - רננו חסידים.mp3",
-"size": 2799456,
+"size": 2799484,
 "ext": "bin",
 "enc": 1,
 "id": 5055,
 "repo": "shiurim-a57",
-"path": "22/5055.bin"
+"path": "22/5055.bin",
+"dur": 175,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\חד גדיא.mp3",
-"size": 3768039,
+"size": 3768067,
 "ext": "bin",
 "enc": 1,
 "id": 5056,
 "repo": "shiurim-a57",
-"path": "22/5056.bin"
+"path": "22/5056.bin",
+"dur": 235,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\מה נשתנה מקהלת זינגערליך ומקהלת נרננה לחן - יעקב רוזמרין.mp3.mpeg",
-"size": 11603164,
+"size": 11603192,
 "ext": "bin",
 "enc": 1,
 "id": 5057,
 "repo": "shiurim-a57",
-"path": "22/5057.bin"
+"path": "22/5057.bin",
+"dur": 282,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - לחג הפסח\\על אחת כמה וכמה.mp3",
-"size": 2284651,
+"size": 2284679,
 "ext": "bin",
 "enc": 1,
 "id": 5058,
 "repo": "shiurim-a57",
-"path": "22/5058.bin"
+"path": "22/5058.bin",
+"dur": 143,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\אל גליל - ציון יחזקאל.mp3",
-"size": 8404891,
+"size": 8404919,
 "ext": "bin",
 "enc": 1,
 "id": 5059,
 "repo": "shiurim-a57",
-"path": "22/5059.bin"
+"path": "22/5059.bin",
+"dur": 521,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\אל חובי סלח - איציק אשל.mp3",
-"size": 5300976,
+"size": 5301004,
 "ext": "bin",
 "enc": 1,
 "id": 5060,
 "repo": "shiurim-a57",
-"path": "22/5060.bin"
+"path": "22/5060.bin",
+"dur": 327,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\אל מאוד נעלה - משה גיאת.mp3",
-"size": 3630351,
+"size": 3630379,
 "ext": "bin",
 "enc": 1,
 "id": 5061,
 "repo": "shiurim-a57",
-"path": "22/5061.bin"
+"path": "22/5061.bin",
+"dur": 222,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\אליך אקרא קא - משה חבושה.mp3",
-"size": 4483024,
+"size": 4483052,
 "ext": "bin",
 "enc": 1,
 "id": 5062,
 "repo": "shiurim-a57",
-"path": "22/5062.bin"
+"path": "22/5062.bin",
+"dur": 277,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\אנא בחסדך - משה חבושה.mp3",
-"size": 5961337,
+"size": 5961365,
 "ext": "bin",
 "enc": 1,
 "id": 5063,
 "repo": "shiurim-a57",
-"path": "22/5063.bin"
+"path": "22/5063.bin",
+"dur": 369,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\אעופה אשכונה - מנדי גרופי.mp3",
-"size": 10327542,
+"size": 10327570,
 "ext": "bin",
 "enc": 1,
 "id": 5064,
 "repo": "shiurim-a57",
-"path": "22/5064.bin"
+"path": "22/5064.bin",
+"dur": 258,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\אתה אל כביר.mp3",
-"size": 4853277,
+"size": 4853305,
 "ext": "bin",
 "enc": 1,
 "id": 5065,
 "repo": "shiurim-a57",
-"path": "22/5065.bin"
+"path": "22/5065.bin",
+"dur": 303,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\בתי צאי - משה גיאת.mp3",
-"size": 9011749,
+"size": 9011777,
 "ext": "bin",
 "enc": 1,
 "id": 5066,
 "repo": "shiurim-a57",
-"path": "22/5066.bin"
+"path": "22/5066.bin",
+"dur": 450,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\גואל יבוא - איציק אשל.mp3",
-"size": 7712447,
+"size": 7712475,
 "ext": "bin",
 "enc": 1,
 "id": 5067,
 "repo": "shiurim-a57",
-"path": "22/5067.bin"
+"path": "22/5067.bin",
+"dur": 304,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\זהו אלי וגואלי - איציק אשל ויחיאל נהרי.mp3",
-"size": 12966055,
+"size": 12966083,
 "ext": "bin",
 "enc": 1,
 "id": 5068,
 "repo": "shiurim-a57",
-"path": "22/5068.bin"
+"path": "22/5068.bin",
+"dur": 323,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\חביבי - איציק אשל.mp3",
-"size": 7256654,
+"size": 7256682,
 "ext": "bin",
 "enc": 1,
 "id": 5069,
 "repo": "shiurim-a57",
-"path": "22/5069.bin"
+"path": "22/5069.bin",
+"dur": 285,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\ידידי השכחת - גו עמר.mp3",
-"size": 7084096,
+"size": 7084124,
 "ext": "bin",
 "enc": 1,
 "id": 5070,
 "repo": "shiurim-a57",
-"path": "22/5070.bin"
+"path": "22/5070.bin",
+"dur": 440,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\אוסף השירים - פיוטים לשמחות\\יעלה יעלה - ציון יחזקאל.mp3",
@@ -64788,8 +65013,9 @@
 "cleaned": true
 },
 "shiurim-a57": {
-"created": false,
-"pages": false
+"created": true,
+"pages": true,
+"cleaned": true
 },
 "shiurim-a58": {
 "created": false,
