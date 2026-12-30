@@ -54900,633 +54900,844 @@
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\ישתבח שמו - יעקב שוואקי.mp3",
-"size": 7768300,
+"size": 7768328,
 "ext": "bin",
 "enc": 1,
 "id": 4926,
 "repo": "shiurim-a56",
-"path": "22/4926.bin"
+"path": "22/4926.bin",
+"dur": 187,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\יתגדל - חיים ישראל.mp3",
-"size": 4957763,
+"size": 4957791,
 "ext": "bin",
 "enc": 1,
 "id": 4927,
 "repo": "shiurim-a56",
-"path": "22/4927.bin"
+"path": "22/4927.bin",
+"dur": 310,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\כוכב מאיר - עוזיה צדוק.wma",
-"size": 4266230,
+"size": 6350334,
 "ext": "bin",
 "enc": 1,
 "id": 4928,
 "repo": "shiurim-a56",
-"path": "22/4928.bin"
+"path": "22/4928.bin",
+"dur": 265,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\כוכבים - שיר השלום - מרדכי בן דוד.mp3",
-"size": 4238456,
+"size": 4238484,
 "ext": "bin",
 "enc": 1,
 "id": 4929,
 "repo": "shiurim-a56",
-"path": "22/4929.bin"
+"path": "22/4929.bin",
+"dur": 210,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\כולם נקבצו - שלמה כהן וישי ריבו.mp3",
-"size": 4267825,
+"size": 4267853,
 "ext": "bin",
 "enc": 1,
 "id": 4930,
 "repo": "shiurim-a56",
-"path": "22/4930.bin"
+"path": "22/4930.bin",
+"dur": 267,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\כולם שרים - בני פרידמן.mp3",
-"size": 9570476,
+"size": 9570504,
 "ext": "bin",
 "enc": 1,
 "id": 4931,
 "repo": "shiurim-a56",
-"path": "22/4931.bin"
+"path": "22/4931.bin",
+"dur": 239,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\כולנו אחד - יידל וורדיגר.MP3",
-"size": 5126144,
+"size": 5126172,
 "ext": "bin",
 "enc": 1,
 "id": 4932,
 "repo": "shiurim-a56",
-"path": "22/4932.bin"
+"path": "22/4932.bin",
+"dur": 320,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\כמה טוב שניפגשנו - אברהם פריד.wma",
-"size": 6358830,
+"size": 6327765,
 "ext": "bin",
 "enc": 1,
 "id": 4933,
 "repo": "shiurim-a56",
-"path": "22/4933.bin"
+"path": "22/4933.bin",
+"dur": 264,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\לא לבד - יהודה דים.wma",
-"size": 3788455,
+"size": 5641267,
 "ext": "bin",
 "enc": 1,
 "id": 4934,
 "repo": "shiurim-a56",
-"path": "22/4934.bin"
+"path": "22/4934.bin",
+"dur": 235,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\לא של חלום - יהודה דים.mp3",
-"size": 4644866,
+"size": 4644894,
 "ext": "bin",
 "enc": 1,
 "id": 4935,
 "repo": "shiurim-a56",
-"path": "22/4935.bin"
+"path": "22/4935.bin",
+"dur": 290,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\להיות שמח - עדי רן.mp3",
-"size": 3692182,
+"size": 3692210,
 "ext": "bin",
 "enc": 1,
 "id": 4936,
 "repo": "shiurim-a56",
-"path": "22/4936.bin"
+"path": "22/4936.bin",
+"dur": 229,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\להתקרב - שמוליק סוכות.mp3",
-"size": 8359308,
+"size": 8359336,
 "ext": "bin",
 "enc": 1,
 "id": 4937,
 "repo": "shiurim-a56",
-"path": "22/4937.bin"
+"path": "22/4937.bin",
+"dur": 209,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\לחיים בירושלים - אברהם פריד.mp3",
-"size": 6649856,
+"size": 6649884,
 "ext": "bin",
 "enc": 1,
 "id": 4938,
 "repo": "shiurim-a56",
-"path": "22/4938.bin"
+"path": "22/4938.bin",
+"dur": 332,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מאמין בניסים - יעקב שוואקי.mp3",
-"size": 9991805,
+"size": 9991833,
 "ext": "bin",
 "enc": 1,
 "id": 4939,
 "repo": "shiurim-a56",
-"path": "22/4939.bin"
+"path": "22/4939.bin",
+"dur": 244,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מבוע - ביני לנדאו.mp3",
-"size": 9404127,
+"size": 9404155,
 "ext": "bin",
 "enc": 1,
 "id": 4940,
 "repo": "shiurim-a56",
-"path": "22/4940.bin"
+"path": "22/4940.bin",
+"dur": 228,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מה אני מבקש - ארי ויענקי היל.mp3",
-"size": 9605844,
+"size": 9605872,
 "ext": "bin",
 "enc": 1,
 "id": 4941,
 "repo": "shiurim-a56",
-"path": "22/4941.bin"
+"path": "22/4941.bin",
+"dur": 240,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מה התכלית - שולי רנד.mp3",
-"size": 8495471,
+"size": 8495499,
 "ext": "bin",
 "enc": 1,
 "id": 4942,
 "repo": "shiurim-a56",
-"path": "22/4942.bin"
+"path": "22/4942.bin",
+"dur": 209,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מודה אני - יעק שוואקי.mp3",
-"size": 6275912,
+"size": 6275940,
 "ext": "bin",
 "enc": 1,
 "id": 4943,
 "repo": "shiurim-a56",
-"path": "22/4943.bin"
+"path": "22/4943.bin",
+"dur": 253,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מוחין דקטנות - שולי רנד.mp3",
-"size": 6479436,
+"size": 6479464,
 "ext": "bin",
 "enc": 1,
 "id": 4944,
 "repo": "shiurim-a56",
-"path": "22/4944.bin"
+"path": "22/4944.bin",
+"dur": 322,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מוכנים - אורי דוידי.mp3",
-"size": 10556391,
+"size": 10556419,
 "ext": "bin",
 "enc": 1,
 "id": 4945,
 "repo": "shiurim-a56",
-"path": "22/4945.bin"
+"path": "22/4945.bin",
+"dur": 262,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מחשב מסלול מחדש - אברהם פריד.mp3",
-"size": 3950585,
+"size": 3950613,
 "ext": "bin",
 "enc": 1,
 "id": 4946,
 "repo": "shiurim-a56",
-"path": "22/4946.bin"
+"path": "22/4946.bin",
+"dur": 247,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מילי ד_שטותא - עדי רן.mp3",
-"size": 4125259,
+"size": 4125287,
 "ext": "bin",
 "enc": 1,
 "id": 4947,
 "repo": "shiurim-a56",
-"path": "22/4947.bin"
+"path": "22/4947.bin",
+"dur": 255,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מישהו הולך תמיד איתי - אהרהם פריד.mp3",
-"size": 10528792,
+"size": 10528820,
 "ext": "bin",
 "enc": 1,
 "id": 4948,
 "repo": "shiurim-a56",
-"path": "22/4948.bin"
+"path": "22/4948.bin",
+"dur": 439,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מלאכים - חיים ישראל.mp3",
-"size": 4379956,
+"size": 4379984,
 "ext": "bin",
 "enc": 1,
 "id": 4949,
 "repo": "shiurim-a56",
-"path": "22/4949.bin"
+"path": "22/4949.bin",
+"dur": 182,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מלך העולם  - חיים ישראל ואודי דמארי.mp3",
-"size": 9681613,
+"size": 9681641,
 "ext": "bin",
 "enc": 1,
 "id": 4950,
 "repo": "shiurim-a56",
-"path": "22/4950.bin"
+"path": "22/4950.bin",
+"dur": 224,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מנעי קולך - אודי דודי.mp3",
-"size": 3931143,
+"size": 3931171,
 "ext": "bin",
 "enc": 1,
 "id": 4951,
 "repo": "shiurim-a56",
-"path": "22/4951.bin"
+"path": "22/4951.bin",
+"dur": 241,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מסלול מחדש - אברהם פריד.wma",
-"size": 6000890,
+"size": 5967902,
 "ext": "bin",
 "enc": 1,
 "id": 4952,
 "repo": "shiurim-a56",
-"path": "22/4952.bin"
+"path": "22/4952.bin",
+"dur": 249,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מרים אותי תמיד - רולי דיקמן.mp3",
-"size": 9615732,
+"size": 9615760,
 "ext": "bin",
 "enc": 1,
 "id": 4953,
 "repo": "shiurim-a56",
-"path": "22/4953.bin"
+"path": "22/4953.bin",
+"dur": 230,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\מרן שלי - יעקב שוואקי.mp3",
-"size": 12071959,
+"size": 12071987,
 "ext": "bin",
 "enc": 1,
 "id": 4954,
 "repo": "shiurim-a56",
-"path": "22/4954.bin"
+"path": "22/4954.bin",
+"dur": 299,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\נחמוני - יובל טייב.mp3",
-"size": 12643274,
+"size": 12643302,
 "ext": "bin",
 "enc": 1,
 "id": 4955,
 "repo": "shiurim-a56",
-"path": "22/4955.bin"
+"path": "22/4955.bin",
+"dur": 314,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\ניגון החיים - חיים ישראל וישי ריבו.mp3",
-"size": 11007276,
+"size": 11007304,
 "ext": "bin",
 "enc": 1,
 "id": 4956,
 "repo": "shiurim-a56",
-"path": "22/4956.bin"
+"path": "22/4956.bin",
+"dur": 272,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\ניצוצות - יעקב שוואקי.mp3",
-"size": 3746898,
+"size": 3746926,
 "ext": "bin",
 "enc": 1,
 "id": 4957,
 "repo": "shiurim-a56",
-"path": "22/4957.bin"
+"path": "22/4957.bin",
+"dur": 233,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\נצח ישראל - יעקב שוואקי.mp3",
-"size": 10844478,
+"size": 10844506,
 "ext": "bin",
 "enc": 1,
 "id": 4958,
 "repo": "shiurim-a56",
-"path": "22/4958.bin"
+"path": "22/4958.bin",
+"dur": 264,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\נשמ_לה - יהודה גרין.mp3",
-"size": 15614792,
+"size": 15614820,
 "ext": "bin",
 "enc": 1,
 "id": 4959,
 "repo": "shiurim-a56",
-"path": "22/4959.bin"
+"path": "22/4959.bin",
+"dur": 389,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\נשמה - שמחה פרידמן.mp3",
-"size": 10407319,
+"size": 10407347,
 "ext": "bin",
 "enc": 1,
 "id": 4960,
 "repo": "shiurim-a56",
-"path": "22/4960.bin"
+"path": "22/4960.bin",
+"dur": 260,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\סיבת הסיבות - ישי ריבו.mp3",
-"size": 8297393,
+"size": 8297421,
 "ext": "bin",
 "enc": 1,
 "id": 4961,
 "repo": "shiurim-a56",
-"path": "22/4961.bin"
+"path": "22/4961.bin",
+"dur": 200,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\עברי אנוכי - שמחה פרידמן.mp3",
-"size": 8789782,
+"size": 8789810,
 "ext": "bin",
 "enc": 1,
 "id": 4962,
 "repo": "shiurim-a56",
-"path": "22/4962.bin"
+"path": "22/4962.bin",
+"dur": 255,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\עברתי בחושך - שמוליק סוכות ובנצי שטיין.mp3",
-"size": 9800555,
+"size": 9800583,
 "ext": "bin",
 "enc": 1,
 "id": 4963,
 "repo": "shiurim-a56",
-"path": "22/4963.bin"
+"path": "22/4963.bin",
+"dur": 240,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\עד אילך - נמואל הרוש.mp3",
-"size": 8060249,
+"size": 8060277,
 "ext": "bin",
 "enc": 1,
 "id": 4964,
 "repo": "shiurim-a56",
-"path": "22/4964.bin"
+"path": "22/4964.bin",
+"dur": 199,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\עד מתי - מרדכי בן דוד.mp3",
-"size": 5683708,
+"size": 5683736,
 "ext": "bin",
 "enc": 1,
 "id": 4965,
 "repo": "shiurim-a56",
-"path": "22/4965.bin"
+"path": "22/4965.bin",
+"dur": 353,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\עד מתי - סנדי שמואלי.mp3",
-"size": 4749576,
+"size": 4749604,
 "ext": "bin",
 "enc": 1,
 "id": 4966,
 "repo": "shiurim-a56",
-"path": "22/4966.bin"
+"path": "22/4966.bin",
+"dur": 297,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\עובר מה שעובר - אברהם פריד.wma",
-"size": 5285056,
+"size": 5257580,
 "ext": "bin",
 "enc": 1,
 "id": 4967,
 "repo": "shiurim-a56",
-"path": "22/4967.bin"
+"path": "22/4967.bin",
+"dur": 219,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\עוד שעה - אברהם פריד.mp3",
-"size": 2519841,
+"size": 2519869,
 "ext": "bin",
 "enc": 1,
 "id": 4968,
 "repo": "shiurim-a56",
-"path": "22/4968.bin"
+"path": "22/4968.bin",
+"dur": 157,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\עלה קטן - אברהם פריד.mp3",
-"size": 4055342,
+"size": 4055370,
 "ext": "bin",
 "enc": 1,
 "id": 4969,
 "repo": "shiurim-a56",
-"path": "22/4969.bin"
+"path": "22/4969.bin",
+"dur": 253,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\עם ישראל - יעקב שוואקי.mp3",
-"size": 4010315,
+"size": 4010343,
 "ext": "bin",
 "enc": 1,
 "id": 4970,
 "repo": "shiurim-a56",
-"path": "22/4970.bin"
+"path": "22/4970.bin",
+"dur": 250,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\עקיבא - אברהם פריד.mp3",
-"size": 8444831,
+"size": 8444859,
 "ext": "bin",
 "enc": 1,
 "id": 4971,
 "repo": "shiurim-a56",
-"path": "22/4971.bin"
+"path": "22/4971.bin",
+"dur": 528,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\ערפל - שולי רנד.mp3",
-"size": 4296112,
+"size": 4296140,
 "ext": "bin",
 "enc": 1,
 "id": 4972,
 "repo": "shiurim-a56",
-"path": "22/4972.bin"
+"path": "22/4972.bin",
+"dur": 213,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\פשוט אנשים - אברהם פריד.wma",
-"size": 5410330,
+"size": 5380460,
 "ext": "bin",
 "enc": 1,
 "id": 4973,
 "repo": "shiurim-a56",
-"path": "22/4973.bin"
+"path": "22/4973.bin",
+"dur": 224,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\צעקה - מרדכי בן דוד.mp3",
-"size": 9385864,
+"size": 9385892,
 "ext": "bin",
 "enc": 1,
 "id": 4974,
 "repo": "shiurim-a56",
-"path": "22/4974.bin"
+"path": "22/4974.bin",
+"dur": 235,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\קבעתי את מושבי - אהרון רזאל.mp3",
-"size": 6250113,
+"size": 6250141,
 "ext": "bin",
 "enc": 1,
 "id": 4975,
 "repo": "shiurim-a56",
-"path": "22/4975.bin"
+"path": "22/4975.bin",
+"dur": 260,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\קובי פרץ ותודה על הכל.mp3",
-"size": 3839531,
+"size": 3839559,
 "ext": "bin",
 "enc": 1,
 "id": 4976,
 "repo": "shiurim-a56",
-"path": "22/4976.bin"
+"path": "22/4976.bin",
+"dur": 240,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\קול דודי - ישי ריבו.mp3",
-"size": 10931329,
+"size": 10931357,
 "ext": "bin",
 "enc": 1,
 "id": 4977,
 "repo": "shiurim-a56",
-"path": "22/4977.bin"
+"path": "22/4977.bin",
+"dur": 266,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\קולות - יעקב שואקי.mp3",
-"size": 4955208,
+"size": 4955236,
 "ext": "bin",
 "enc": 1,
 "id": 4978,
 "repo": "shiurim-a56",
-"path": "22/4978.bin"
+"path": "22/4978.bin",
+"dur": 0,
+"skip": "פגום - לא ניתן לנגן",
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\קטנות שבקטנות - מוטי וויס.mp3",
-"size": 7564874,
+"size": 7564902,
 "ext": "bin",
 "enc": 1,
 "id": 4979,
 "repo": "shiurim-a56",
-"path": "22/4979.bin"
+"path": "22/4979.bin",
+"dur": 184,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\קמצן קדוש -שלום למר.mp4",
-"size": 18305330,
+"size": 361801,
 "ext": "bin",
 "enc": 1,
 "id": 4980,
 "repo": "shiurim-a56",
-"path": "22/4980.bin"
+"path": "22/4980.bin",
+"dur": 15,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\רגע לפני לילה - משה פלד.mp3",
-"size": 7652903,
+"size": 7652931,
 "ext": "bin",
 "enc": 1,
 "id": 4981,
 "repo": "shiurim-a56",
-"path": "22/4981.bin"
+"path": "22/4981.bin",
+"dur": 187,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\ריבונו של עולם - רולי אזרחי.mp3",
-"size": 3908008,
+"size": 3908036,
 "ext": "bin",
 "enc": 1,
 "id": 4982,
 "repo": "shiurim-a56",
-"path": "22/4982.bin"
+"path": "22/4982.bin",
+"dur": 231,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\רכבת פרונזאית - יעקב שוואקי.mp3",
-"size": 4907177,
+"size": 4907205,
 "ext": "bin",
 "enc": 1,
 "id": 4983,
 "repo": "shiurim-a56",
-"path": "22/4983.bin"
+"path": "22/4983.bin",
+"dur": 303,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\רק מילים פשוטות - אברהם פריד.wma",
-"size": 4309726,
+"size": 4283944,
 "ext": "bin",
 "enc": 1,
 "id": 4984,
 "repo": "shiurim-a56",
-"path": "22/4984.bin"
+"path": "22/4984.bin",
+"dur": 178,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\רק תפילה - אברהם פריד.mp3",
-"size": 4419337,
+"size": 4419365,
 "ext": "bin",
 "enc": 1,
 "id": 4985,
 "repo": "shiurim-a56",
-"path": "22/4985.bin"
+"path": "22/4985.bin",
+"dur": 276,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שבורי לב - אברהם פריד.mp3",
-"size": 9565033,
+"size": 9565061,
 "ext": "bin",
 "enc": 1,
 "id": 4986,
 "repo": "shiurim-a56",
-"path": "22/4986.bin"
+"path": "22/4986.bin",
+"dur": 235,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שיר היונה - יעקב שוואקי.mp3",
-"size": 6519427,
+"size": 6519455,
 "ext": "bin",
 "enc": 1,
 "id": 4987,
 "repo": "shiurim-a56",
-"path": "22/4987.bin"
+"path": "22/4987.bin",
+"dur": 264,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שיר השבבניק - יהודה דים.wma",
-"size": 6143001,
+"size": 9157766,
 "ext": "bin",
 "enc": 1,
 "id": 4988,
 "repo": "shiurim-a56",
-"path": "22/4988.bin"
+"path": "22/4988.bin",
+"dur": 382,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שיר פשוט- משה קליין.mp3",
-"size": 8470477,
+"size": 8470505,
 "ext": "bin",
 "enc": 1,
 "id": 4989,
 "repo": "shiurim-a56",
-"path": "22/4989.bin"
+"path": "22/4989.bin",
+"dur": 210,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שירת העשבים - אברהם פריד.wma",
-"size": 5732452,
+"size": 5704588,
 "ext": "bin",
 "enc": 1,
 "id": 4990,
 "repo": "shiurim-a56",
-"path": "22/4990.bin"
+"path": "22/4990.bin",
+"dur": 238,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שישו ושמחו - אברהם פריד.mp3",
-"size": 5190708,
+"size": 5190736,
 "ext": "bin",
 "enc": 1,
 "id": 4991,
 "repo": "shiurim-a56",
-"path": "22/4991.bin"
+"path": "22/4991.bin",
+"dur": 323,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שלא עשני גוי - אברהם פריד.mp3",
-"size": 4141523,
+"size": 4141551,
 "ext": "bin",
 "enc": 1,
 "id": 4992,
 "repo": "shiurim-a56",
-"path": "22/4992.bin"
+"path": "22/4992.bin",
+"dur": 259,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שלח לי כח - אברהם פריד.wma",
-"size": 6278290,
+"size": 6250651,
 "ext": "bin",
 "enc": 1,
 "id": 4993,
 "repo": "shiurim-a56",
-"path": "22/4993.bin"
+"path": "22/4993.bin",
+"dur": 260,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שמור נא עלינו - תזמורת שלהבת.mp3",
-"size": 2604892,
+"size": 2604920,
 "ext": "bin",
 "enc": 1,
 "id": 4994,
 "repo": "shiurim-a56",
-"path": "22/4994.bin"
+"path": "22/4994.bin",
+"dur": 163,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שנים סוכר אחד קפה - אהרון רזאל.mp3",
-"size": 9354554,
+"size": 9354582,
 "ext": "bin",
 "enc": 1,
 "id": 4995,
 "repo": "shiurim-a56",
-"path": "22/4995.bin"
+"path": "22/4995.bin",
+"dur": 292,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\+ אוסף השירים - יהודים מקורים\\שקעה חמה - שלמה יהודה רכניץ ומשה מנדלוביץ.mp3",
@@ -64572,8 +64783,9 @@
 "cleaned": true
 },
 "shiurim-a56": {
-"created": false,
-"pages": false
+"created": true,
+"pages": true,
+"cleaned": true
 },
 "shiurim-a57": {
 "created": false,
