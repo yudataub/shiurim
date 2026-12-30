@@ -433,15 +433,41 @@ function refreshRows(){
   });
   $("bPlay").textContent=audio.paused?"▶":"❚❚";
 }
+// 31.12.2026: שירי "שירו למלך" (x.k) שמורים מוצפנים בריפואים (iv+AES-GCM) – מורידים, מפענחים ומנגנים מהזיכרון
+var loading=false,wantPlay=false,mkey=null,blobs={},SILENT="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
+function getBlob(x){
+  if(blobs[x.i])return blobs[x.i];
+  if(!mkey)mkey=crypto.subtle.importKey("raw",Uint8Array.from(atob(window.MEDIA_KEY),function(c){return c.charCodeAt(0);}),"AES-GCM",false,["decrypt"]);
+  var p=blobs[x.i]=Promise.all([mkey,fetch(x.u).then(function(r){if(!r.ok)throw 0;return r.arrayBuffer();})]).then(function(a){
+    return crypto.subtle.decrypt({name:"AES-GCM",iv:a[1].slice(0,12)},a[0],a[1].slice(12));
+  }).then(function(b){return URL.createObjectURL(new Blob([b],{type:"audio/mpeg"}));});
+  p.catch(function(){delete blobs[x.i];});
+  return p;
+}
+function trimBlobs(keep){Object.keys(blobs).forEach(function(i){if(keep.indexOf(+i)<0){blobs[i].then(function(u){URL.revokeObjectURL(u);},function(){});delete blobs[i];}});}
+function setSrc(x,noStart){
+  var dl=$("bDl");
+  if(!x.k){loading=false;trimBlobs([]);audio.src=x.u;dl.href=x.u;dl.removeAttribute("download");return;}
+  loading=true;wantPlay=!noStart;dl.removeAttribute("href");
+  audio.src=SILENT;if(!noStart)audio.play().catch(function(){});   // פותח את הנגן בתוך הלחיצה (נחוץ באייפון)
+  var nx=queue[queue.indexOf(x)+1];
+  trimBlobs([x.i,nx?nx.i:0]);
+  getBlob(x).then(function(u){
+    if(cur!==x)return;
+    loading=false;audio.src=u;audio.playbackRate=rates[ri];dl.href=u;dl.download=x.t+".mp3";
+    if(wantPlay)audio.play().catch(refreshRows);
+    if(nx&&nx.k&&wantPlay)getBlob(nx).catch(function(){});   // השיר הבא מוכן מראש
+  },function(){if(cur===x){loading=false;audio.removeAttribute("src");toast("השיר עדיין לא זמין — נסו שוב בעוד כמה דקות");refreshRows();}});
+}
 function play(x,noStart){
   if(queue.indexOf(x)<0)queue=[x];
-  cur=x;audio.src=x.u;audio.playbackRate=rates[ri];
+  cur=x;setSrc(x,noStart);audio.playbackRate=rates[ri];
   var start=pos[x.i]&&x.d&&pos[x.i]<x.d-10?pos[x.i]:0;
-  audio.addEventListener("loadedmetadata",function f(){audio.removeEventListener("loadedmetadata",f);if(start)audio.currentTime=start;});
+  audio.addEventListener("loadedmetadata",function f(){if(loading)return;audio.removeEventListener("loadedmetadata",f);if(cur!==x)return;audio.playbackRate=rates[ri];if(start)audio.currentTime=start;});
   $("pTitle").textContent=x.t;$("pSub").textContent=topicName(x.c)+(x.s?" · "+x.s:"");
-  $("bDl").href=x.u;$("player").classList.add("on");
+  $("player").classList.add("on");
   store.set("shiurim.last",x.i);
-  if(!noStart)audio.play().catch(function(){});
+  if(!noStart&&!x.k)audio.play().catch(function(){});
   if("mediaSession" in navigator){
     navigator.mediaSession.metadata=new MediaMetadata({title:x.t,artist:topicName(x.c),album:"קטלוג השיעורים"});
     navigator.mediaSession.setActionHandler("nexttrack",next);
@@ -451,7 +477,7 @@ function play(x,noStart){
   }
   refreshRows();
 }
-function toggle(){if(!cur)return;if(audio.paused)audio.play().catch(function(){});else audio.pause();}
+function toggle(){if(!cur)return;if(loading){wantPlay=!wantPlay;return;}if(audio.paused)audio.play().catch(function(){});else audio.pause();}
 function skip(s){if(cur)audio.currentTime=Math.max(0,audio.currentTime+s);}
 function next(){if(!cur)return;var k=queue.indexOf(cur);if(k>=0&&k<queue.length-1)play(queue[k+1]);}
 function prev(){if(!cur)return;if(audio.currentTime>5){audio.currentTime=0;return;}var k=queue.indexOf(cur);if(k>0)play(queue[k-1]);}
@@ -467,15 +493,16 @@ $("bShare").onclick=function(){
   else prompt("העתיקו את הקישור:",u);
 };
 audio.addEventListener("play",refreshRows);audio.addEventListener("pause",refreshRows);
-audio.addEventListener("error",function(){if(cur)toast("השיעור עדיין לא זמין — נסו שוב בעוד כמה דקות");});
+audio.addEventListener("error",function(){if(cur&&!loading&&audio.getAttribute("src"))toast("השיעור עדיין לא זמין — נסו שוב בעוד כמה דקות");});
 var lastSave=0;
 audio.addEventListener("timeupdate",function(){
+  if(loading)return;
   var d=audio.duration||(cur&&cur.d)||0;
   if(!seeking&&d)$("seek").value=Math.round(audio.currentTime/d*1000);
   $("tCur").textContent=fmt(audio.currentTime);$("tDur").textContent=fmt(d);
   if(cur&&Date.now()-lastSave>4000){lastSave=Date.now();pos[cur.i]=Math.floor(audio.currentTime);store.set("shiurim.pos",pos);}
 });
-audio.addEventListener("ended",function(){if(cur){done[cur.i]=1;delete pos[cur.i];store.set("shiurim.done",done);store.set("shiurim.pos",pos);}if(sleepEnd){sleepStop();toast("🌙 השיעור הסתיים — לילה טוב");refreshRows();return;}next();});
+audio.addEventListener("ended",function(){if(loading)return;if(cur){done[cur.i]=1;delete pos[cur.i];store.set("shiurim.done",done);store.set("shiurim.pos",pos);}if(sleepEnd){sleepStop();toast("🌙 השיעור הסתיים — לילה טוב");refreshRows();return;}next();});
 $("seek").addEventListener("input",function(){seeking=true;var d=audio.duration||(cur&&cur.d)||0;$("tCur").textContent=fmt(this.value/1000*d);});
 $("seek").addEventListener("change",function(){var d=audio.duration||(cur&&cur.d)||0;if(d)audio.currentTime=this.value/1000*d;seeking=false;});
 document.addEventListener("keydown",function(e){
@@ -540,7 +567,7 @@ if(!L.length)view.innerHTML='<div class="empty">הקטלוג בבנייה — ה
 }
 (function(){
   // 9.12.2026: כל הקטלוג נעול בקוד גישה – data.js מכיל רק window.LOCKED מוצפן
-  function show(d){window.TOPICS=d.topics;window.LESSONS=d.lessons;window.VIDEOS=d.videos;window.LESSONS_UPDATED=d.updated;window.MUSIC=null;bootShiurim();}
+  function show(d){window.TOPICS=d.topics;window.LESSONS=d.lessons;window.VIDEOS=d.videos;window.LESSONS_UPDATED=d.updated;window.MEDIA_KEY=d.mk;window.MUSIC=null;bootShiurim();}
   function form(){
     document.getElementById("view").innerHTML='<form id="mkF" style="max-width:340px;margin:40px auto;text-align:center" autocomplete="off">'+
       '<h2 style="margin:0 0 8px">🔒 הקטלוג נפתח בקוד גישה</h2>'+

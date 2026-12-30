@@ -32,6 +32,14 @@ PACK_BYTES = 900 * 1000 * 1000
 MAX_FILE = 95 * 1024 * 1024
 COMMIT_BYTES = 250 * 1000 * 1000      # push בכמה commits — push ענק נכשל יותר
 AUDIO_EXT = {"mp3", "m4a"}
+# 31.12.2026: אוסף שאינו ב-G: (שם ברירת המחדל) – נקרא מהתיקייה המקומית ועולה לריפואים *מוצפן* (AES-256-GCM),
+# כי אלה הקלטות מסחריות ו-GitHub Pages פתוח לכול. המפתח (MEDIA_KEY) נכנס ל-data.js הנעול; בריפו הציבורי הוא לא נמצא.
+_DL = "C:\\Users\\User\\Downloads\\\u200f\u200fתיקיה חדשה (2)\\שירו למלך - השירים"
+ENC_ROOTS = {"22 - שירו למלך": _DL}
+ENC_SKIP_DIRS = ("שירו למלך - הספר",)          # תמונות ופרסומי הספר, לא שירים
+ENC_EXT = {"mp3", "wma", "mp4", "mpeg", "m4a"}  # מה שאינו mp3 מומר (mp4 – רק הקול)
+ENC_PACK = 500 * 1000 * 1000                    # המשתמש: הרבה ריפואים קטנים
+MEDIA_KEY = r"C:\Users\User\secrets\shiurim-media.key"
 EXCLUDE_TOPICS = ()   # מוזיקה נוספה 2026-10-06 (בקשת המשתמש) — וידאו עדיין לא
 
 
@@ -56,6 +64,52 @@ def save(m):
     os.replace(tmp, MANIFEST)
 
 
+def is_enc(rel):
+    return rel.split("\\")[0] in ENC_ROOTS
+
+
+def src_path(rel):
+    top, _, rest = rel.partition("\\")
+    return os.path.join(ENC_ROOTS[top], rest) if top in ENC_ROOTS else os.path.join(SRC_ROOT, rel)
+
+
+def media_key():
+    import base64, secrets
+    if not os.path.exists(MEDIA_KEY):
+        with open(MEDIA_KEY, "x") as f:
+            f.write(base64.b64encode(secrets.token_bytes(32)).decode())
+    with open(MEDIA_KEY) as f:
+        return f.read().strip()
+
+
+def enc_bytes(rel):
+    """→ (קובץ מוצפן: iv(12)+ct, משך). mp3 נכנס כמו שהוא; כל קידוד אחר מומר ל-mp3."""
+    import base64, secrets, tempfile
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    p = src_path(rel)
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries",
+                        "stream=codec_name:format=format_name", "-of", "json", p],
+                       capture_output=True, text=True, encoding="utf-8")
+    j = json.loads(r.stdout or "{}")
+    codec = (j.get("streams") or [{}])[0].get("codec_name")
+    if codec == "mp3" and j["format"]["format_name"] == "mp3":
+        dur = probe(p)
+        with open(p, "rb") as f:
+            data = f.read()
+    else:
+        fd, tmp = tempfile.mkstemp(suffix=".mp3"); os.close(fd)
+        try:
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", p, "-map", "0:a:0", "-map_metadata", "-1",
+                            *(["-c:a", "copy"] if codec == "mp3" else ["-c:a", "libmp3lame", "-b:a", "192k"]), tmp], check=False)
+            dur = probe(tmp)
+            with open(tmp, "rb") as f:
+                data = f.read()
+        finally:
+            os.remove(tmp)
+    iv = secrets.token_bytes(12)
+    return iv + AESGCM(base64.b64decode(media_key())).encrypt(iv, data, None), dur
+
+
 def topic_num(rel):
     t = rel.split("\\")[0]
     return t.split(" ")[0] if t[:2].isdigit() else "xx"
@@ -76,6 +130,14 @@ def plan(m):
             if rel.split("\\")[0].startswith(EXCLUDE_TOPICS) or rel in known:
                 continue
             new.append({"rel": rel, "size": os.path.getsize(p), "ext": ext})
+    for top, root in ENC_ROOTS.items():
+        for d, dirs, fs in os.walk(root):
+            dirs[:] = sorted(x for x in dirs if x not in ENC_SKIP_DIRS)
+            for n in sorted(fs):
+                p = os.path.join(d, n)
+                rel = top + "\\" + os.path.relpath(p, root)
+                if n.rsplit(".", 1)[-1].lower() in ENC_EXT and rel not in known:
+                    new.append({"rel": rel, "size": os.path.getsize(p), "ext": "bin", "enc": 1})
     new.sort(key=lambda x: x["rel"])
     next_id = max([f["id"] for f in m["files"]], default=0) + 1
     # ממשיכים למלא את הריפו האחרון, ואז פותחים חדש
@@ -91,7 +153,7 @@ def plan(m):
         if f["size"] > MAX_FILE:
             f["repo"] = None; f["skip"] = "גדול מ-95MB"
         else:
-            if cur is None or used[cur] + f["size"] > PACK_BYTES:
+            if cur is None or used[cur] + f["size"] > (ENC_PACK if f.get("enc") else PACK_BYTES):
                 n = 1
                 while "%s%02d" % (PREFIX, n) in used or "%s%02d" % (PREFIX, n) in m["repos"]:
                     n += 1
@@ -119,7 +181,13 @@ def probe(p):
 
 def stage_one(f):
     dst = os.path.join(MEDIA, f["repo"], f["path"].replace("/", "\\"))
-    if not (os.path.exists(dst) and os.path.getsize(dst) == f["size"]):
+    if f.get("enc"):
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        data, f["dur"] = enc_bytes(f["rel"])
+        with open(dst, "wb") as fh:
+            fh.write(data)
+        f["size"] = len(data)
+    elif not (os.path.exists(dst) and os.path.getsize(dst) == f["size"]):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         # כונן G: (Drive for Desktop) מחזיר לפעמים קובץ חלקי בלי שגיאה — 4 קבצים עלו
         # קטועים כך ב-2026-10-06. לכן בודקים גודל אחרי ההעתקה ומנסים שוב.
@@ -132,7 +200,7 @@ def stage_one(f):
         else:
             raise RuntimeError("העתקה חלקית שוב ושוב: %s" % f["rel"])
         os.replace(dst + ".part", dst)
-    if not f.get("dur"):
+    if not f.get("dur") and not f.get("enc"):
         f["dur"] = probe(dst)
     if not f["dur"]:
         # ffprobe לא מצליח לקרוא = גם הדפדפן לא ינגן. בפועל: קובץ ריק, ו-686 מקטעי
@@ -299,7 +367,11 @@ def catalog(m):
             "d": f.get("dur", 0),
             "z": f["size"],
             "_l": letter,
+            **({"k": 1} if f.get("enc") else {}),
         })
+        if f.get("enc"):   # הדף מוריד ב-fetch – הכתובת הישירה, כי להפניה מ-github.io אין CORS
+            items[-1]["u"] = "https://www.kol-toda.co.il/%s/%s" % (f["repo"], f["path"])
+            items[-1]["t"] = layout.shiru_title(layout.fix_chars(os.path.basename(f["rel"])).rsplit(".", 1)[0])
     size = collections.Counter((x["c"], x["s"]) for x in items)
     # קבוצה כללית (בלי שם / "שיעורים כלליים"): סדרה שחוזרת 3+ פעמים מקבלת קבוצה משלה
     generic = ("", "שיעורים כלליים")
@@ -335,7 +407,8 @@ def catalog(m):
                 x["s"] = k
         del x["_l"]
     before = len(items)
-    items = drop_near_dups(items)
+    # האוסף המוצפן נשאר שלם במדורים שלו – לא משתתף בהסתרת הכפילויות
+    items = sorted(drop_near_dups([x for x in items if not x.get("k")]) + [x for x in items if x.get("k")], key=lambda x: x["i"])
     if before != len(items):
         log("catalog: %d כפילויות הוסתרו" % (before - len(items)))
     used = {x["c"] for x in items}
@@ -351,6 +424,8 @@ def catalog(m):
         return
     from lock import encrypt
     data = {"topics": meta, "lessons": items, "videos": ALL_VIDEOS, "updated": time.strftime("%d/%m/%Y")}
+    if any(x.get("k") for x in items):
+        data["mk"] = media_key()
     out = os.path.join(CATALOG_DIR, "data.js")
     with open(out, "w", encoding="utf-8") as fh:
         fh.write("// נוצר ע\"י tools/publish.py catalog - אל תערכו ידנית. הקטלוג מוצפן (קוד גישה)\nwindow.LOCKED=")
@@ -448,9 +523,11 @@ def verify(m, fix=True):
     if not fix:
         return bad
     for f in bad:
-        src = os.path.join(SRC_ROOT, f["rel"])
+        src = src_path(f["rel"])
+        if not os.path.exists(src):
+            log("  המקור כבר לא במחשב: %s" % f["rel"]); continue
         for attempt in range(5):
-            data = open(src, "rb").read()
+            data = enc_bytes(f["rel"])[0] if f.get("enc") else open(src, "rb").read()
             if len(data) == f["size"]:
                 break
             time.sleep(10)
@@ -492,7 +569,7 @@ def main():
     if a.cmd == "push":
         for r in repos: push_repo(m, r)
     if a.cmd == "all":
-        for r in repos:   # ריפו אחרי ריפו — כך הקטלוג מתמלא בהדרגה גם אם עוצרים באמצע
+        for r in [r for r in repos if not m["repos"][r].get("cleaned")]:   # ריפו אחרי ריפו — כך הקטלוג מתמלא בהדרגה גם אם עוצרים באמצע
             stage(m, r); push_repo(m, r); catalog(m)
     if a.cmd == "catalog": catalog(m)
     if a.cmd == "status": status(m)

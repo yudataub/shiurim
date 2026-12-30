@@ -30,6 +30,7 @@ TOPICS = [
     ("misc",      "📂", "שונות", "הדרכות ושונות", "lessons"),
     ("hodaya",    "🙌", "שירי הודיה לבורא עולם", "81 שירי שבח והודיה לפי סדר א-ב, עוברים לבד משיר לשיר", "music"),
     ("hodaya2",   "🎶", "שירי הודיה בלשון הקודש – מהדורה ב'", "אותם 81 שירי שבח והודיה בביצועים אחרים, לפי סדר א-ב, עוברים לבד משיר לשיר", "music"),
+    ("shiru",     "👑", "שירו למלך", "אוסף השירים של שירו למלך: חתן כלה, שירי תורה, שבת, פסח, השקטים, הקיצביים, גלות ונחמה ועוד", "music"),
     ("carlebach", "🎸", "שלמה קרליבך", "אוסף שירי קרליבך", "music"),
     ("nigunim",   "🎻", "ניגונים וחסידות", "גלעד פוטולסקי, ניגוני ברסלב, ניגוני חב\"ד", "music"),
     ("shabbat",   "🕯️", "שירי שבת ומלווה מלכה", "זמירות שבת, מלווה מלכה, שירת הים, שירי הודאה", "music"),
@@ -44,7 +45,7 @@ NAMES = {t[0]: t[2] for t in TOPICS}
 TOP = {"01": "torah", "02": "positive", "03": "gratitude", "04": "happy", "05": "psych",
        "06": "meditation", "07": "couple", "08": "praise", "09": "success", "11": "success",
        "12": "carlebach", "13": "calm", "14": "israel", "15": "health", "16": "shiri",
-       "17": "spirit", "18": "kids", "19": "nature", "20": "hodaya", "21": "hodaya2"}  # 20 = שירי הודיה לבורא עולם (9.12.2026)
+       "17": "spirit", "18": "kids", "19": "nature", "20": "hodaya", "21": "hodaya2", "22": "shiru"}  # 20 = שירי הודיה לבורא עולם (9.12.2026)
 # בתוך "99 - קבצים שונים" ו"שירים יהודים" — תת-התיקייה הראשונה קובעת
 SUB99 = {"01": "israel", "07": "nature", "02": "israel", "03": "couple", "04": "torah", "05": "kids", "06": "misc", "08": "health",
          "09": "singers", "10": "couple", "11": "psych", "12": "torah", "99": "misc"}
@@ -122,8 +123,25 @@ def _clean_segs(segs, topic):
     return " · ".join(out[:2]), letter
 
 
+def shiru_group(folder):
+    """"+ אוסף השירים - חתן כלה" → "חתן כלה" (המדורים בדיוק כמו בתיקייה של המשתמש, 31.12.2026)."""
+    g = re.sub(r"^[\s+\u200e\u200f]*(אוסף השירים\s*-\s*)?", "", folder)
+    return re.sub(r"^לג בעומר", 'ל"ג בעומר', " ".join(g.split()))
+
+
+def shiru_title(t):
+    """מספר רצועה מהדיסק בתחילת השם יורד, ו-_ שהחליף גרש/גרשיים חוזר."""
+    t = re.sub(r"\.mp3$", "", t, flags=re.I)
+    t = re.sub(r"([א-ת]{2,})_([א-ת])(?![א-ת])", r'\1"\2', t)
+    t = re.sub(r"(?<=[א-ת])_", "'", t)
+    t = re.sub(r"^\d+(_\d+)?\s*[-.]?\s*(?=\S)", "", t).replace("_", " ")
+    return " ".join(t.split())
+
+
 def place(rel):
     """נתיב יחסי (מפריד \\) → (topic_id, group, letter)."""
+    if rel.startswith("22 - "):
+        return "shiru", shiru_group(rel.split("\\")[1]), ""
     segs = fix_chars(rel).split("\\")[:-1]
     top = segs[0]
     m = _num.match(top)
