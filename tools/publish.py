@@ -349,6 +349,32 @@ def drop_near_dups(items, weak=("misc", "other", "compil")):
     return keep
 
 
+WORDS_FILE = r"C:\shiurim-audio\shiru-words.json"   # {שם השיר בלי הזמר: {t: מילים, s: מקור, ok: 1 בטוח / 0 כנראה}}
+
+
+def shiru_words(items):
+    """מילות "שירו למלך": רק שירים שמילותיהם מהמקורות. נכנסות לתוך data.js המוצפן בלבד.
+    לכל שיר w = מקום ברשימה; שיר בלי w מקבל בדף כפתור חיפוש."""
+    import re
+    if not os.path.exists(WORDS_FILE):
+        return []
+    with open(WORDS_FILE, encoding="utf-8") as fh:
+        src = json.load(fh)
+    out, pos = [], {}
+    for x in items:
+        if not x.get("k"):
+            continue
+        ph = re.split(r"\s+[-–]\s*|\s*[-–]\s+", re.sub(r"\([^)]*\)", "", x["t"]))[0]
+        ph = re.sub(r"\s\d+$", "", ph).strip()
+        w = src.get(ph)
+        if w:
+            if ph not in pos:
+                pos[ph] = len(out)
+                out.append([w["t"], w["s"], w["ok"]])
+            x["w"] = pos[ph]
+    return out
+
+
 def catalog(m):
     """הנושאים והקבוצות נקבעים ב-layout.py — אפשר לשנות ולהריץ שוב בלי להעלות קבצים."""
     import collections
@@ -372,6 +398,7 @@ def catalog(m):
         if f.get("enc"):   # הדף מוריד ב-fetch – הכתובת הישירה, כי להפניה מ-github.io אין CORS
             items[-1]["u"] = "https://www.kol-toda.co.il/%s/%s" % (f["repo"], f["path"])
             items[-1]["t"] = layout.shiru_title(layout.fix_chars(os.path.basename(f["rel"])).rsplit(".", 1)[0])
+    words = shiru_words(items)
     size = collections.Counter((x["c"], x["s"]) for x in items)
     # קבוצה כללית (בלי שם / "שיעורים כלליים"): סדרה שחוזרת 3+ פעמים מקבלת קבוצה משלה
     generic = ("", "שיעורים כלליים")
@@ -426,6 +453,7 @@ def catalog(m):
     data = {"topics": meta, "lessons": items, "videos": ALL_VIDEOS, "updated": time.strftime("%d/%m/%Y")}
     if any(x.get("k") for x in items):
         data["mk"] = media_key()
+        data["words"] = words
     out = os.path.join(CATALOG_DIR, "data.js")
     with open(out, "w", encoding="utf-8") as fh:
         fh.write("// נוצר ע\"י tools/publish.py catalog - אל תערכו ידנית. הקטלוג מוצפן (קוד גישה)\nwindow.LOCKED=")

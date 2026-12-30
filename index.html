@@ -83,6 +83,11 @@ main{max-width:1180px;margin:0 auto;padding:28px 16px}
 .lesson .ln{font-size:.98rem;line-height:1.35;word-break:break-word}
 .lesson .lp{font-size:.78rem;color:var(--muted);margin-top:2px}
 .lesson .dur{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.wbtn{flex:none;border:1px solid #e3d3b0;background:#fffaf0;color:#6b4e16;border-radius:999px;padding:5px 11px;font:inherit;font-size:.8rem;line-height:1.2;white-space:nowrap;text-decoration:none;cursor:pointer}
+.wbtn:hover,.wbtn[aria-expanded=true]{background:#fbe9c3}
+.wbtn.s{border-style:dashed;color:var(--muted)}
+.words{padding:12px 20px 16px;background:#fffaf0;border-top:1px dashed #e3d3b0;font-size:1.12rem;line-height:1.95;white-space:pre-line}
+.words small{display:block;margin-top:8px;font-size:.8rem;line-height:1.4;color:var(--muted)}
 .lesson .done{color:#3c8a4e;font-size:.8rem}
 .prog{height:3px;background:#efe5d2;border-radius:2px;margin-top:5px;overflow:hidden}
 .prog i{display:block;height:100%;background:var(--gold)}
@@ -307,7 +312,21 @@ function lessonRow(x,q,showTopic){
     (sub?'<div class="lp">'+hi(sub,q)+'</div>':"")+
     (p>1&&!done[x.i]?'<div class="prog"><i style="width:'+p.toFixed(1)+'%"></i></div>':"")+'</div>'+
     (done[x.i]?'<span class="done" title="נשמע">✓</span>':"")+
-    '<span class="dur">'+(x.d?fmt(x.d):"")+'</span></div>';
+    wordsBtn(x)+'<span class="dur">'+(x.d?fmt(x.d):"")+'</span></div>';
+}
+// 31.12.2026: מילים לשירי "שירו למלך" – מהמקורות בלבד; לשאר השירים קישור לחיפוש
+function wordsBtn(x){
+  if(!x.k||!(window.WORDS||[]).length)return "";
+  if(x.w!=null)return '<button class="wbtn" aria-expanded="false">📜 מילים</button>';
+  return '<a class="wbtn s" target="_blank" rel="noopener" title="חיפוש המילים בגוגל" href="https://www.google.com/search?q='+encodeURIComponent("מילים לשיר "+x.t.replace(/\s+[-–]\s*|\s*[-–]\s+/g," "))+'">🔍 חיפוש מילים</a>';
+}
+function toggleWords(b){
+  var row=b.closest(".lesson"),n=row.nextElementSibling;
+  if(n&&n.classList.contains("words")){n.remove();b.setAttribute("aria-expanded","false");return;}
+  var w=window.WORDS[byId[row.dataset.i].w],d=document.createElement("div");
+  d.className="words";d.textContent=w[0];
+  var s=document.createElement("small");s.textContent="מקור: "+w[1]+(w[2]?"":" · כנראה אלה המילים (הזיהוי לפי שם השיר)");
+  d.appendChild(s);row.after(d);b.setAttribute("aria-expanded","true");
 }
 
 function renderHome(){
@@ -416,6 +435,7 @@ window.addEventListener("hashchange",function(){
 
 view.addEventListener("click",function(e){
   var vr=e.target.closest(".vrow");if(vr){openVideo(vr.dataset.v);return;}
+  var wb=e.target.closest(".wbtn");if(wb){if(wb.tagName==="BUTTON")toggleWords(wb);return;}
   var row=e.target.closest(".lesson");if(!row)return;
   var x=byId[row.dataset.i];if(!x)return;
   if(cur&&cur.i===x.i){toggle();return;}
@@ -567,7 +587,7 @@ if(!L.length)view.innerHTML='<div class="empty">הקטלוג בבנייה — ה
 }
 (function(){
   // 9.12.2026: כל הקטלוג נעול בקוד גישה – data.js מכיל רק window.LOCKED מוצפן
-  function show(d){window.TOPICS=d.topics;window.LESSONS=d.lessons;window.VIDEOS=d.videos;window.LESSONS_UPDATED=d.updated;window.MEDIA_KEY=d.mk;window.MUSIC=null;bootShiurim();}
+  function show(d){window.TOPICS=d.topics;window.LESSONS=d.lessons;window.VIDEOS=d.videos;window.LESSONS_UPDATED=d.updated;window.MEDIA_KEY=d.mk;window.WORDS=d.words;window.MUSIC=null;bootShiurim();}
   function form(){
     document.getElementById("view").innerHTML='<form id="mkF" style="max-width:340px;margin:40px auto;text-align:center" autocomplete="off">'+
       '<h2 style="margin:0 0 8px">🔒 הקטלוג נפתח בקוד גישה</h2>'+
