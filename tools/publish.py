@@ -349,6 +349,7 @@ def drop_near_dups(items, weak=("misc", "other", "compil")):
     return keep
 
 
+SONGS_FILE = r"C:\shiurim-audio\song-words.json"    # מילים/קישורים לשאר השירים, לפי מזהה
 WORDS_FILE = r"C:\shiurim-audio\shiru-words.json"   # {שם השיר בלי הזמר: {t: מילים, s: מקור, ok: 1 בטוח / 0 כנראה}}
 
 
@@ -372,6 +373,24 @@ def shiru_words(items):
                 pos[ph] = len(out)
                 out.append([w["t"], w["s"], w["ok"]])
             x["w"] = pos[ph]
+    # שאר השירים (31.12.2026): לפי מזהה הקובץ. w = [מילים, מקור, בטוח], l = [קישור, C/T/J, בטוח], q = טקסט לחיפוש
+    if os.path.exists(SONGS_FILE):
+        with open(SONGS_FILE, encoding="utf-8") as fh:
+            more = json.load(fh)
+        for x in items:
+            e = more.get(str(x["i"]))
+            if not e or ("w" in x and "w" not in e):
+                continue
+            if "w" in e:
+                key = tuple(e["w"])
+                if key not in pos:
+                    pos[key] = len(out)
+                    out.append(e["w"])
+                x["w"] = pos[key]
+            elif "l" in e:
+                x["l"] = e["l"]
+            else:
+                x["q"] = e["q"]
     return out
 
 

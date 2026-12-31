@@ -86,6 +86,14 @@ main{max-width:1180px;margin:0 auto;padding:28px 16px}
 .wbtn{flex:none;border:1px solid #e3d3b0;background:#fffaf0;color:#6b4e16;border-radius:999px;padding:5px 11px;font:inherit;font-size:.8rem;line-height:1.2;white-space:nowrap;text-decoration:none;cursor:pointer}
 .wbtn:hover,.wbtn[aria-expanded=true]{background:#fbe9c3}
 .wbtn.s{border-style:dashed;color:var(--muted)}
+.balloon{position:fixed;z-index:60;width:min(420px,calc(100vw - 16px));max-height:min(520px,calc(100vh - 16px));display:flex;flex-direction:column;background:#fffaf0;border:1px solid #d9c08a;border-radius:14px;box-shadow:0 14px 40px rgba(40,25,0,.28);overflow:hidden}
+.balloon .bh{display:flex;align-items:center;gap:10px;padding:9px 14px;background:#f7ead0;font-size:.92rem}
+.balloon .bh b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.balloon .bh a{color:#6b4e16;font-size:.82rem;white-space:nowrap}
+.balloon .bh button{border:0;background:none;font:inherit;cursor:pointer;color:#6b4e16;padding:4px 6px}
+.balloon .bt{padding:12px 18px;overflow:auto;overscroll-behavior:contain;font-size:1.12rem;line-height:1.9;white-space:pre-line}
+.balloon small{padding:7px 14px 9px;color:var(--muted);font-size:.78rem}
+.balloon iframe{border:0;width:100%;height:min(420px,60vh);background:#fff}
 .words{padding:12px 20px 16px;background:#fffaf0;border-top:1px dashed #e3d3b0;font-size:1.12rem;line-height:1.95;white-space:pre-line}
 .words small{display:block;margin-top:8px;font-size:.8rem;line-height:1.4;color:var(--muted)}
 .lesson .done{color:#3c8a4e;font-size:.8rem}
@@ -315,11 +323,44 @@ function lessonRow(x,q,showTopic){
     wordsBtn(x)+'<span class="dur">'+(x.d?fmt(x.d):"")+'</span></div>';
 }
 // 31.12.2026: מילים לשירי "שירו למלך" – מהמקורות בלבד; לשאר השירים קישור לחיפוש
+var SITES={C:"CMusic",T:"Tab4U",J:"Jyrics"};
 function wordsBtn(x){
-  if(!x.k||!(window.WORDS||[]).length)return "";
+  if(!(window.WORDS||[]).length)return "";
   if(x.w!=null)return '<button class="wbtn" aria-expanded="false">📜 מילים</button>';
-  return '<a class="wbtn s" target="_blank" rel="noopener" title="חיפוש המילים בגוגל" href="https://www.google.com/search?q='+encodeURIComponent("מילים לשיר "+x.t.replace(/\s+[-–]\s*|\s*[-–]\s+/g," "))+'">🔍 חיפוש מילים</a>';
+  if(x.l&&x.l[1]==="C")return '<button class="wbtn" data-site="1" aria-expanded="false">📜 מילים</button>';
+  if(x.l)return '<a class="wbtn" target="_blank" rel="noopener noreferrer" title="'+(x.l[2]?"":"כנראה, לפי שם השיר · ")+'המילים באתר '+SITES[x.l[1]]+'" href="'+esc(x.l[0])+'">📜 מילים ↗</a>';
+  if(!x.k&&!x.q)return "";
+  return '<a class="wbtn s" target="_blank" rel="noopener noreferrer" title="חיפוש המילים בגוגל" href="https://www.google.com/search?q='+encodeURIComponent("מילים לשיר "+(x.q||x.t).replace(/\s+[-–]\s*|\s*[-–]\s+/g," "))+'">🔍 חיפוש מילים</a>';
 }
+// בלון המילים: עמידה עם העכבר על הכפתור. מילים מהמקורות – מהקטלוג; שיר מ-CMusic – העמוד שלהם עצמו, בלי סקריפטים (sandbox) ולכן בלי פרסומות
+var bal=null,balBtn=null,balPin=false,balT=0;
+function closeBalloon(){clearTimeout(balT);if(bal){bal.remove();bal=null;}if(balBtn&&balBtn.dataset.site)balBtn.setAttribute("aria-expanded","false");balBtn=null;balPin=false;}
+function openBalloon(b,pin){
+  if(balBtn===b){balPin=balPin||pin;return;}
+  closeBalloon();
+  var x=byId[b.closest(".lesson").dataset.i];if(!x)return;
+  bal=document.createElement("div");bal.className="balloon";bal.setAttribute("role","dialog");bal.setAttribute("aria-label","מילות השיר");
+  var h=document.createElement("div"),t=document.createElement("b"),c=document.createElement("button"),s=document.createElement("small");
+  h.className="bh";t.textContent=x.t;c.textContent="✕";c.setAttribute("aria-label","סגירה");c.onclick=closeBalloon;h.appendChild(t);
+  if(x.w!=null){
+    var w=window.WORDS[x.w],d=document.createElement("div");d.className="bt";d.textContent=w[0];
+    s.textContent="מקור: "+w[1]+(w[2]?"":" · כנראה אלה המילים (לפי שם השיר)");
+    h.appendChild(c);bal.append(h,d,s);
+  }else{
+    var a=document.createElement("a"),f=document.createElement("iframe");
+    a.href=x.l[0];a.target="_blank";a.rel="noopener noreferrer";a.textContent="לעמוד המלא ↗";h.appendChild(a);h.appendChild(c);
+    f.setAttribute("sandbox","");f.referrerPolicy="no-referrer";f.title="מילות השיר באתר CMusic";f.src=x.l[0]+"#article";
+    s.textContent="מתוך אתר CMusic"+(x.l[2]?"":" · כנראה, לפי שם השיר");
+    bal.classList.add("site");bal.append(h,f,s);
+  }
+  document.body.appendChild(bal);balBtn=b;balPin=!!pin;if(b.dataset.site)b.setAttribute("aria-expanded","true");
+  var r=b.getBoundingClientRect(),W=bal.offsetWidth,H=bal.offsetHeight,vw=document.documentElement.clientWidth,below=innerHeight-r.bottom-90;
+  bal.style.left=Math.max(8,Math.min(vw-W-8,r.left+r.width/2-W/2))+"px";
+  bal.style.top=Math.max(8,H+8<=below||below>r.top?Math.min(r.bottom+8,innerHeight-H-8):r.top-H-8)+"px";
+  bal.addEventListener("mouseenter",function(){clearTimeout(balT);});
+  bal.addEventListener("mouseleave",leaveBalloon);
+}
+function leaveBalloon(){clearTimeout(balT);if(!balPin)balT=setTimeout(closeBalloon,300);}
 function toggleWords(b){
   var row=b.closest(".lesson"),n=row.nextElementSibling;
   if(n&&n.classList.contains("words")){n.remove();b.setAttribute("aria-expanded","false");return;}
@@ -435,12 +476,30 @@ window.addEventListener("hashchange",function(){
 
 view.addEventListener("click",function(e){
   var vr=e.target.closest(".vrow");if(vr){openVideo(vr.dataset.v);return;}
-  var wb=e.target.closest(".wbtn");if(wb){if(wb.tagName==="BUTTON")toggleWords(wb);return;}
+  var wb=e.target.closest(".wbtn");
+  if(wb){
+    if(wb.dataset.site){if(balBtn===wb&&balPin)closeBalloon();else openBalloon(wb,true);}
+    else if(wb.tagName==="BUTTON"){closeBalloon();toggleWords(wb);}
+    return;
+  }
   var row=e.target.closest(".lesson");if(!row)return;
   var x=byId[row.dataset.i];if(!x)return;
   if(cur&&cur.i===x.i){toggle();return;}
   play(x);
 });
+
+if(matchMedia("(hover:hover)").matches){
+  view.addEventListener("mouseover",function(e){
+    var b=e.target.closest("button.wbtn");if(!b||balPin||b===balBtn&&(clearTimeout(balT),1))return;
+    if(!b.dataset.site&&b.getAttribute("aria-expanded")==="true")return;
+    clearTimeout(balT);balT=setTimeout(function(){if(b.isConnected)openBalloon(b,false);},250);
+  });
+  view.addEventListener("mouseout",function(e){if(e.target.closest("button.wbtn"))leaveBalloon();});
+}
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeBalloon();});
+document.addEventListener("click",function(e){if(bal&&!bal.contains(e.target)&&!e.target.closest(".wbtn"))closeBalloon();});
+addEventListener("scroll",function(){if(bal&&!balPin&&!bal.matches(":hover"))closeBalloon();},{passive:true});
+addEventListener("hashchange",closeBalloon);
 
 // ----- player -----
 var audio=$("audio"),cur=null,rates=[1,1.25,1.5,1.75,2,.75],ri=0,seeking=false;
