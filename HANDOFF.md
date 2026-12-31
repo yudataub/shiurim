@@ -89,3 +89,12 @@ python -X utf8 publish.py catalog    # רק לבנות ולדחוף מחדש א�
   בדף: עד 3 כפתורים (📜 מילים / 🌐 אתר / 📄 דרייב). קוד אתר Z = Zemirot Database. מילים מלאות (w) רק למקורות ולפיוטים ישנים שהטקסט שלהם נבדק; פיוט חדש או שמחברו לא ידוע = l+g.
   בניית המסמך מחדש: `doc3.py` → העלאה כ-HTML לדרייב (מומר ל-Google Doc) → `heads.py <פלט read_doc>` → `apply3.py` → `publish.py catalog` (הכול ב-words-tools). העלאה חדשה = מזהה מסמך חדש וכותרות חדשות, ולכן לשינוי קטן עדיף לערוך את המסמך עצמו.
 - תיקיות ריקות כבר בהורדה מהמקור: זמירות לשבת, ימים נוראים, אלול, מועדים והלל, ראש חודש.
+
+## בוט השירים "מצא לי שיר" (31.12.2026) – `/shiurim/#bot`
+שואלים "שיר שמתאים לשמואל א פרק ד", והבוט קורא את הפרק, מחפש בכמה כיוונים, קורא מילים וממליץ עם הסבר. מתחת לכל שיר יש שורת נגן.
+- `songs-bot.js` = המסך + קוד החיפוש (בין `SEARCH-START` ל-`SEARCH-END`; רץ גם בסוכן במחשב, לשמור על הסימנים). `songs-bot.enc` = הנתונים, מוצפנים בקוד המאגר.
+- השרת: `kol-bot /songs` (`C:\kol-toda-build\bot-worker\src\private_songs.js` = ההוראות והכלים). הקוד נבדק מול הסוד `SHIURIM_KEY`; **אם מחליפים את קוד המאגר** – גם `npx wrangler secret put SHIURIM_KEY`. שום שאלה לא נרשמת.
+- מי עונה: Claude במחשב הראשי (`C:\kol-topics\pc-bots\site_pc_agent.mjs`, `bot === "songs"`), ולכן המחשב צריך להיות דולק. ב-`pc_mode.py off` עונה ה-API והדף מריץ את הכלים בעצמו.
+- התיאורים (על מה השיר, מוטיבים, סיפורים מתאימים, אופי): `C:\shiurim-audio\songs-bot\chars.json`, נכתבו ב-Haiku. תיאור לא נכון – מתקנים שם. שירים בלי מילים מסומנים `u:1`, והבוט אומר שכדאי להאזין.
+- **נוספו שירים או מילים:** `publish.py catalog` → `python -X utf8 C:\shiurim-audio\songs-bot\build.py --new` → `publish.py catalog` (בכולם LOCK_CODE בסביבה).
+- בדיקה מקומית: `KT_CODE=<קוד> node C:\kol-topics\pc-bots\site_pc_agent.mjs --test songs "שאלה"` (`KT_SONGS=<תיקייה>` = קבצים מקומיים).
