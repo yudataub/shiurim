@@ -67357,57 +67357,75 @@
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק גלות ונחמה\\רצה השם - אברהם פריד.mp3",
-"size": 8370434,
+"size": 8370462,
 "ext": "bin",
 "enc": 1,
 "id": 5964,
 "repo": "shiurim-a69",
-"path": "22/5964.bin"
+"path": "22/5964.bin",
+"dur": 523,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק גלות ונחמה\\שבתי לירושלים - שרוליק ורדיגר.mp3",
-"size": 5795840,
+"size": 5795868,
 "ext": "bin",
 "enc": 1,
 "id": 5965,
 "repo": "shiurim-a69",
-"path": "22/5965.bin"
+"path": "22/5965.bin",
+"dur": 362,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק גלות ונחמה\\שישו את ירושלים - עמית ליסטוונד.mp3",
-"size": 4080117,
+"size": 4080145,
 "ext": "bin",
 "enc": 1,
 "id": 5966,
 "repo": "shiurim-a69",
-"path": "22/5966.bin"
+"path": "22/5966.bin",
+"dur": 255,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק גלות ונחמה\\שלמה שמחה- על כן ציון.mp3",
-"size": 4944423,
+"size": 4944451,
 "ext": "bin",
 "enc": 1,
 "id": 5967,
 "repo": "shiurim-a69",
-"path": "22/5967.bin"
+"path": "22/5967.bin",
+"dur": 309,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק גלות ונחמה\\שערי דמעות - יידל וורדיגר.mp3",
-"size": 4232450,
+"size": 4232478,
 "ext": "bin",
 "enc": 1,
 "id": 5968,
 "repo": "shiurim-a69",
-"path": "22/5968.bin"
+"path": "22/5968.bin",
+"dur": 264,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק גלות ונחמה\\שפוך חמתך - אלי פרידמן.mp3",
-"size": 5689553,
+"size": 5689581,
 "ext": "bin",
 "enc": 1,
 "id": 5969,
 "repo": "shiurim-a69",
-"path": "22/5969.bin"
+"path": "22/5969.bin",
+"dur": 327,
+"staged": true,
+"pushed": true
 }
 ],
 "repos": {
@@ -67752,8 +67770,9 @@
 "cleaned": true
 },
 "shiurim-a69": {
-"created": false,
-"pages": false
+"created": true,
+"pages": true,
+"cleaned": true
 }
 }
 }
