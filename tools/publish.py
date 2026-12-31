@@ -534,7 +534,7 @@ def publish_catalog(n):
     d = CATALOG_DIR
     if not os.path.isdir(os.path.join(d, ".git")):
         return
-    git(d, "add", "index.html", "data.js", "videos.js", "README.md", ".nojekyll", ".gitignore",
+    git(d, "add", "index.html", "data.js", "videos.js", "songs-bot.js", "songs-bot.enc", "README.md", ".nojekyll", ".gitignore",
         "tools/publish.py", "tools/lock.py", "tools/layout.py", "tools/manifest.json", "HANDOFF.md")
     if not git(d, "diff", "--cached", "--name-only").strip():
         return
