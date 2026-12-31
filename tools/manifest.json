@@ -64225,849 +64225,1131 @@
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\הרחמן - נו נו נו - אברהם פריד.mp3",
-"size": 3516961,
+"size": 3516989,
 "ext": "bin",
 "enc": 1,
 "id": 5703,
 "repo": "shiurim-a66",
-"path": "22/5703.bin"
+"path": "22/5703.bin",
+"dur": 219,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\הרחמן הוא ישלח לנו - צמד רעים.mpeg",
-"size": 1601965,
+"size": 1601993,
 "ext": "bin",
 "enc": 1,
 "id": 5704,
 "repo": "shiurim-a66",
-"path": "22/5704.bin"
+"path": "22/5704.bin",
+"dur": 100,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\השם חפץ - שלמה שמחה וגדעון לוין.mp3",
-"size": 3770496,
+"size": 3770524,
 "ext": "bin",
 "enc": 1,
 "id": 5705,
 "repo": "shiurim-a66",
-"path": "22/5705.bin"
+"path": "22/5705.bin",
+"dur": 236,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\השם מלך - גד ובני אלבז.mp3",
-"size": 3917483,
+"size": 3917511,
 "ext": "bin",
 "enc": 1,
 "id": 5706,
 "repo": "shiurim-a66",
-"path": "22/5706.bin"
+"path": "22/5706.bin",
+"dur": 243,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\השמח בחלקו - אלי פרידמן.mp3",
-"size": 3895296,
+"size": 3895324,
 "ext": "bin",
 "enc": 1,
 "id": 5707,
 "repo": "shiurim-a66",
-"path": "22/5707.bin"
+"path": "22/5707.bin",
+"dur": 243,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\התקבצו מלאכים - אידיש נחת.mp3",
-"size": 4877959,
+"size": 4877987,
 "ext": "bin",
 "enc": 1,
 "id": 5708,
 "repo": "shiurim-a66",
-"path": "22/5708.bin"
+"path": "22/5708.bin",
+"dur": 305,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ואהבת - דדי גראוכר.mp3",
-"size": 5257694,
+"size": 5257722,
 "ext": "bin",
 "enc": 1,
 "id": 5709,
 "repo": "shiurim-a66",
-"path": "22/5709.bin"
+"path": "22/5709.bin",
+"dur": 327,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ואהבת - מרדכי בן דוד.mp3",
-"size": 4575278,
+"size": 4575306,
 "ext": "bin",
 "enc": 1,
 "id": 5710,
 "repo": "shiurim-a66",
-"path": "22/5710.bin"
+"path": "22/5710.bin",
+"dur": 284,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ואהבת לרעך כמוך - מקהלת בני הישיבות.mp3",
-"size": 5618134,
+"size": 5618162,
 "ext": "bin",
 "enc": 1,
 "id": 5711,
 "repo": "shiurim-a66",
-"path": "22/5711.bin"
+"path": "22/5711.bin",
+"dur": 351,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ואטהר - ליפא שמעלצר.mp3",
-"size": 4956447,
+"size": 4956475,
 "ext": "bin",
 "enc": 1,
 "id": 5712,
 "repo": "shiurim-a66",
-"path": "22/5712.bin"
+"path": "22/5712.bin",
+"dur": 310,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ואמר ביום ההוא - מוטי שטינמיץ.mp4",
-"size": 48617531,
+"size": 4796780,
 "ext": "bin",
 "enc": 1,
 "id": 5713,
 "repo": "shiurim-a66",
-"path": "22/5713.bin"
+"path": "22/5713.bin",
+"dur": 200,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ואמר ביום ההוא - עמית ליסטוונד.mp3",
-"size": 4686467,
+"size": 4686495,
 "ext": "bin",
 "enc": 1,
 "id": 5714,
 "repo": "shiurim-a66",
-"path": "22/5714.bin"
+"path": "22/5714.bin",
+"dur": 291,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ואנחנו עמך - חב_ד.mp3",
-"size": 1228689,
+"size": 1228717,
 "ext": "bin",
 "enc": 1,
 "id": 5715,
 "repo": "shiurim-a66",
-"path": "22/5715.bin"
+"path": "22/5715.bin",
+"dur": 68,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ואני קרבת אלקים - מוטי שטינמיץ.mp3",
-"size": 10446479,
+"size": 10446507,
 "ext": "bin",
 "enc": 1,
 "id": 5716,
 "repo": "shiurim-a66",
-"path": "22/5716.bin"
+"path": "22/5716.bin",
+"dur": 250,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ואשי ישראל - אלי גרסטנר.mp3",
-"size": 5065631,
+"size": 5065659,
 "ext": "bin",
 "enc": 1,
 "id": 5717,
 "repo": "shiurim-a66",
-"path": "22/5717.bin"
+"path": "22/5717.bin",
+"dur": 317,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ואתה אמרת - נמואל הרוש.mp3",
-"size": 8956627,
+"size": 8956655,
 "ext": "bin",
 "enc": 1,
 "id": 5718,
 "repo": "shiurim-a66",
-"path": "22/5718.bin"
+"path": "22/5718.bin",
+"dur": 222,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ובא לציון - רגש.mp3",
-"size": 3832233,
+"size": 3832261,
 "ext": "bin",
 "enc": 1,
 "id": 5719,
 "repo": "shiurim-a66",
-"path": "22/5719.bin"
+"path": "22/5719.bin",
+"dur": 239,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ובאותו הזמן - אברהם פריד.mp3",
-"size": 10542799,
+"size": 10542827,
 "ext": "bin",
 "enc": 1,
 "id": 5720,
 "repo": "shiurim-a66",
-"path": "22/5720.bin"
+"path": "22/5720.bin",
+"dur": 246,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ובאותו הזמן - יוסי גולדשטין.mp3",
-"size": 3904689,
+"size": 3904717,
 "ext": "bin",
 "enc": 1,
 "id": 5721,
 "repo": "shiurim-a66",
-"path": "22/5721.bin"
+"path": "22/5721.bin",
+"dur": 243,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ובאותו הזמן - יידל וורדיגר.mp3",
-"size": 3261113,
+"size": 3261141,
 "ext": "bin",
 "enc": 1,
 "id": 5722,
 "repo": "shiurim-a66",
-"path": "22/5722.bin"
+"path": "22/5722.bin",
+"dur": 204,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ובאותו הזמן - מנדי גרופי.MP3",
-"size": 4966970,
+"size": 4966998,
 "ext": "bin",
 "enc": 1,
 "id": 5723,
 "repo": "shiurim-a66",
-"path": "22/5723.bin"
+"path": "22/5723.bin",
+"dur": 305,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\והוי מקבל - יידל וורדיגר.mp3",
-"size": 4267536,
+"size": 4267564,
 "ext": "bin",
 "enc": 1,
 "id": 5724,
 "repo": "shiurim-a66",
-"path": "22/5724.bin"
+"path": "22/5724.bin",
+"dur": 355,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\והיה - פרחי מיאמי.mp3",
-"size": 6511263,
+"size": 6511291,
 "ext": "bin",
 "enc": 1,
 "id": 5725,
 "repo": "shiurim-a66",
-"path": "22/5725.bin"
+"path": "22/5725.bin",
+"dur": 404,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\והיה כעץ - יצליח - ניגוני בעלזא.mp3",
-"size": 3665920,
+"size": 3665948,
 "ext": "bin",
 "enc": 1,
 "id": 5726,
 "repo": "shiurim-a66",
-"path": "22/5726.bin"
+"path": "22/5726.bin",
+"dur": 223,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\והיה מחניך קדוש - פרחי מיאמי.mp3",
-"size": 4057174,
+"size": 4057202,
 "ext": "bin",
 "enc": 1,
 "id": 5727,
 "repo": "shiurim-a66",
-"path": "22/5727.bin"
+"path": "22/5727.bin",
+"dur": 249,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\והיו עיני וליבי - שלמה כהן.mp3",
-"size": 4274947,
+"size": 4274975,
 "ext": "bin",
 "enc": 1,
 "id": 5728,
 "repo": "shiurim-a66",
-"path": "22/5728.bin"
+"path": "22/5728.bin",
+"dur": 257,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\והריקותי - דדי גראוכר.mp3",
-"size": 5838558,
+"size": 5838586,
 "ext": "bin",
 "enc": 1,
 "id": 5729,
 "repo": "shiurim-a66",
-"path": "22/5729.bin"
+"path": "22/5729.bin",
+"dur": 365,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\והריקותי לכם - אהרלה סעמט.mp3",
-"size": 1601797,
+"size": 1601825,
 "ext": "bin",
 "enc": 1,
 "id": 5730,
 "repo": "shiurim-a66",
-"path": "22/5730.bin"
+"path": "22/5730.bin",
+"dur": 80,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\והרקותי - האחים פיאמנטה.mp3",
-"size": 2804836,
+"size": 2804864,
 "ext": "bin",
 "enc": 1,
 "id": 5731,
 "repo": "shiurim-a66",
-"path": "22/5731.bin"
+"path": "22/5731.bin",
+"dur": 172,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\והתענג על השם - יעקב שוואקי.mp3",
-"size": 3483736,
+"size": 3483764,
 "ext": "bin",
 "enc": 1,
 "id": 5732,
 "repo": "shiurim-a66",
-"path": "22/5732.bin"
+"path": "22/5732.bin",
+"dur": 217,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וזכרת את השם - אל תשליכני - ברוך לוין.mp3",
-"size": 10665972,
+"size": 10666000,
 "ext": "bin",
 "enc": 1,
 "id": 5733,
 "repo": "shiurim-a66",
-"path": "22/5733.bin"
+"path": "22/5733.bin",
+"dur": 258,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וחסד השם - ניגוני בעלזא.mp3",
-"size": 1745090,
+"size": 1745118,
 "ext": "bin",
 "enc": 1,
 "id": 5734,
 "repo": "shiurim-a66",
-"path": "22/5734.bin"
+"path": "22/5734.bin",
+"dur": 105,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וטוב בעינך - שלמה קרליבך.mp3",
-"size": 2649265,
+"size": 2649293,
 "ext": "bin",
 "enc": 1,
 "id": 5735,
 "repo": "shiurim-a66",
-"path": "22/5735.bin"
+"path": "22/5735.bin",
+"dur": 220,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ויבן עוזיהו - האחרים פיאמנטה.mp3",
-"size": 2391267,
+"size": 2391295,
 "ext": "bin",
 "enc": 1,
 "id": 5736,
 "repo": "shiurim-a66",
-"path": "22/5736.bin"
+"path": "22/5736.bin",
+"dur": 149,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וידעו - מנדי וורדיגר.mp3",
-"size": 2369183,
+"size": 2369211,
 "ext": "bin",
 "enc": 1,
 "id": 5737,
 "repo": "shiurim-a66",
-"path": "22/5737.bin"
+"path": "22/5737.bin",
+"dur": 197,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וידעו - ניגוני בעלזא.mp3",
-"size": 2455197,
+"size": 2455225,
 "ext": "bin",
 "enc": 1,
 "id": 5738,
 "repo": "shiurim-a66",
-"path": "22/5738.bin"
+"path": "22/5738.bin",
+"dur": 150,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וידעו כי אתה - יונתן רזאל.mp3",
-"size": 3735339,
+"size": 3735367,
 "ext": "bin",
 "enc": 1,
 "id": 5739,
 "repo": "shiurim-a66",
-"path": "22/5739.bin"
+"path": "22/5739.bin",
+"dur": 224,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ויהי בישורון - ניגונים סקוורא.mp3",
-"size": 14823552,
+"size": 14823580,
 "ext": "bin",
 "enc": 1,
 "id": 5740,
 "repo": "shiurim-a66",
-"path": "22/5740.bin"
+"path": "22/5740.bin",
+"dur": 330,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ויזכו - שלמה שמחה.mp3",
-"size": 5513847,
+"size": 5513875,
 "ext": "bin",
 "enc": 1,
 "id": 5741,
 "repo": "shiurim-a66",
-"path": "22/5741.bin"
+"path": "22/5741.bin",
+"dur": 340,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ויזניץ- מחרוזת לאורו, עוד ישמע, בורא עולם.mp3",
-"size": 9702470,
+"size": 9702498,
 "ext": "bin",
 "enc": 1,
 "id": 5742,
 "repo": "shiurim-a66",
-"path": "22/5742.bin"
+"path": "22/5742.bin",
+"dur": 606,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וימלא - איזיק האוניג.mp3",
-"size": 3488833,
+"size": 3488861,
 "ext": "bin",
 "enc": 1,
 "id": 5743,
 "repo": "shiurim-a66",
-"path": "22/5743.bin"
+"path": "22/5743.bin",
+"dur": 218,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וימלא - מיכאל שטרייכר.mp3",
-"size": 4397016,
+"size": 4397044,
 "ext": "bin",
 "enc": 1,
 "id": 5744,
 "repo": "shiurim-a66",
-"path": "22/5744.bin"
+"path": "22/5744.bin",
+"dur": 275,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ויעזור - יואל פאלקאוויטש.mp3",
-"size": 6484276,
+"size": 6484304,
 "ext": "bin",
 "enc": 1,
 "id": 5745,
 "repo": "shiurim-a66",
-"path": "22/5745.bin"
+"path": "22/5745.bin",
+"dur": 160,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ויעזור ויגן ויושיע - ניגוני בעלזא.mp3",
-"size": 1176685,
+"size": 1176713,
 "ext": "bin",
 "enc": 1,
 "id": 5746,
 "repo": "shiurim-a66",
-"path": "22/5746.bin"
+"path": "22/5746.bin",
+"dur": 70,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ויעזור ויגן ויושיע - רגש.mp3",
-"size": 4731341,
+"size": 4731369,
 "ext": "bin",
 "enc": 1,
 "id": 5747,
 "repo": "shiurim-a66",
-"path": "22/5747.bin"
+"path": "22/5747.bin",
+"dur": 295,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ויעשו כולם - הגרמש שפירא זצל.mp3",
-"size": 808551,
+"size": 808579,
 "ext": "bin",
 "enc": 1,
 "id": 5748,
 "repo": "shiurim-a66",
-"path": "22/5748.bin"
+"path": "22/5748.bin",
+"dur": 199,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ויעשו כולם - פרחי דגל אגודה.mpeg",
-"size": 3366480,
+"size": 3366508,
 "ext": "bin",
 "enc": 1,
 "id": 5749,
 "repo": "shiurim-a66",
-"path": "22/5749.bin"
+"path": "22/5749.bin",
+"dur": 247,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וכי ידיו - פרחי לונדון.mp3",
-"size": 3655562,
+"size": 3655590,
 "ext": "bin",
 "enc": 1,
 "id": 5750,
 "repo": "shiurim-a66",
-"path": "22/5750.bin"
+"path": "22/5750.bin",
+"dur": 225,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וכל קרני - חבד טיש.mp3",
-"size": 1388223,
+"size": 1388251,
 "ext": "bin",
 "enc": 1,
 "id": 5751,
 "repo": "shiurim-a66",
-"path": "22/5751.bin"
+"path": "22/5751.bin",
+"dur": 66,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ולא אמר - דודו פישר.mp3",
-"size": 5446212,
+"size": 5446240,
 "ext": "bin",
 "enc": 1,
 "id": 5752,
 "repo": "shiurim-a66",
-"path": "22/5752.bin"
+"path": "22/5752.bin",
+"dur": 337,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ונזכה - מרדכי בן דוד.mp3",
-"size": 3909925,
+"size": 3909953,
 "ext": "bin",
 "enc": 1,
 "id": 5753,
 "repo": "shiurim-a66",
-"path": "22/5753.bin"
+"path": "22/5753.bin",
+"dur": 242,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וספרתם לכם - רננו חסידים.mp3",
-"size": 2799456,
+"size": 2799484,
 "ext": "bin",
 "enc": 1,
 "id": 5754,
 "repo": "shiurim-a66",
-"path": "22/5754.bin"
+"path": "22/5754.bin",
+"dur": 175,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ועננו בורא עולם - פילהרמונה.mp3",
-"size": 3711862,
+"size": 3711890,
 "ext": "bin",
 "enc": 1,
 "id": 5755,
 "repo": "shiurim-a66",
-"path": "22/5755.bin"
+"path": "22/5755.bin",
+"dur": 232,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ופדויי השם - אלי פרידמן.mp3",
-"size": 4188345,
+"size": 4188373,
 "ext": "bin",
 "enc": 1,
 "id": 5756,
 "repo": "shiurim-a66",
-"path": "22/5756.bin"
+"path": "22/5756.bin",
+"dur": 260,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ופדויי השם - ניגוני בעלזא.mp3",
-"size": 4538059,
+"size": 4538087,
 "ext": "bin",
 "enc": 1,
 "id": 5757,
 "repo": "shiurim-a66",
-"path": "22/5757.bin"
+"path": "22/5757.bin",
+"dur": 283,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ופדויי השם - תזמורת שלהבת.mp3",
-"size": 779939,
+"size": 779967,
 "ext": "bin",
 "enc": 1,
 "id": 5758,
 "repo": "shiurim-a66",
-"path": "22/5758.bin"
+"path": "22/5758.bin",
+"dur": 48,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ופרצת - אריאל זילבר.mp3",
-"size": 6863535,
+"size": 6863563,
 "ext": "bin",
 "enc": 1,
 "id": 5759,
 "repo": "shiurim-a66",
-"path": "22/5759.bin"
+"path": "22/5759.bin",
+"dur": 171,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ופרצת - ברוך לוין.mp3",
-"size": 11344151,
+"size": 11344179,
 "ext": "bin",
 "enc": 1,
 "id": 5760,
 "repo": "shiurim-a66",
-"path": "22/5760.bin"
+"path": "22/5760.bin",
+"dur": 276,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\וקווי השם - דדי גראוכר.mp3",
-"size": 5213170,
+"size": 5213198,
 "ext": "bin",
 "enc": 1,
 "id": 5761,
 "repo": "shiurim-a66",
-"path": "22/5761.bin"
+"path": "22/5761.bin",
+"dur": 326,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ושכנתי - יעקב שוואקי.mp3",
-"size": 3217140,
+"size": 3217168,
 "ext": "bin",
 "enc": 1,
 "id": 5762,
 "repo": "shiurim-a66",
-"path": "22/5762.bin"
+"path": "22/5762.bin",
+"dur": 201,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ותגלה ותראה - אהרלה סעמט.mp3",
-"size": 5270274,
+"size": 5270302,
 "ext": "bin",
 "enc": 1,
 "id": 5763,
 "repo": "shiurim-a66",
-"path": "22/5763.bin"
+"path": "22/5763.bin",
+"dur": 128,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ותחזינה - שלמה קרליבך.mp3",
-"size": 3847732,
+"size": 3847760,
 "ext": "bin",
 "enc": 1,
 "id": 5764,
 "repo": "shiurim-a66",
-"path": "22/5764.bin"
+"path": "22/5764.bin",
+"dur": 240,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ותחזינה עינינו - דדי גראוכר.mp3",
-"size": 3031084,
+"size": 3031112,
 "ext": "bin",
 "enc": 1,
 "id": 5765,
 "repo": "shiurim-a66",
-"path": "22/5765.bin"
+"path": "22/5765.bin",
+"dur": 189,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ותחזינה ענינו - להקת חסידיש.mp3",
-"size": 6219695,
+"size": 6219723,
 "ext": "bin",
 "enc": 1,
 "id": 5766,
 "repo": "shiurim-a66",
-"path": "22/5766.bin"
+"path": "22/5766.bin",
+"dur": 388,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ותמיד נספר - להקת מעגלים.mp3",
-"size": 4543144,
+"size": 4543172,
 "ext": "bin",
 "enc": 1,
 "id": 5767,
 "repo": "shiurim-a66",
-"path": "22/5767.bin"
+"path": "22/5767.bin",
+"dur": 284,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ותן בנו - הענטעלעך.mp3",
-"size": 3176295,
+"size": 3176323,
 "ext": "bin",
 "enc": 1,
 "id": 5768,
 "repo": "shiurim-a66",
-"path": "22/5768.bin"
+"path": "22/5768.bin",
+"dur": 151,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\זכור - ליפא שמעלצר.mp3",
-"size": 6189006,
+"size": 6189034,
 "ext": "bin",
 "enc": 1,
 "id": 5769,
 "repo": "shiurim-a66",
-"path": "22/5769.bin"
+"path": "22/5769.bin",
+"dur": 386,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\זכור אהבת קדומים - ליבי - שלמה כהן.mp3",
-"size": 6427907,
+"size": 6427935,
 "ext": "bin",
 "enc": 1,
 "id": 5770,
 "repo": "shiurim-a66",
-"path": "22/5770.bin"
+"path": "22/5770.bin",
+"dur": 398,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\זכות אבות - תזמורת שלהבת.mp3",
-"size": 7920088,
+"size": 7920116,
 "ext": "bin",
 "enc": 1,
 "id": 5771,
 "repo": "shiurim-a66",
-"path": "22/5771.bin"
+"path": "22/5771.bin",
+"dur": 198,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\זכרני נא - דב שורין.mp3",
-"size": 5808147,
+"size": 5808175,
 "ext": "bin",
 "enc": 1,
 "id": 5772,
 "repo": "shiurim-a66",
-"path": "22/5772.bin"
+"path": "22/5772.bin",
+"dur": 363,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\זכרני נא - דדי גראוכר.mp3",
-"size": 4304167,
+"size": 4304195,
 "ext": "bin",
 "enc": 1,
 "id": 5773,
 "repo": "shiurim-a66",
-"path": "22/5773.bin"
+"path": "22/5773.bin",
+"dur": 269,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\זכרני נא - פרחי מיאמי.mp3",
-"size": 7439300,
+"size": 7439328,
 "ext": "bin",
 "enc": 1,
 "id": 5774,
 "repo": "shiurim-a66",
-"path": "22/5774.bin"
+"path": "22/5774.bin",
+"dur": 461,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\זמרו אלוקים זמרו - אהרלה סעמט.mp3",
-"size": 2195171,
+"size": 2195199,
 "ext": "bin",
 "enc": 1,
 "id": 5775,
 "repo": "shiurim-a66",
-"path": "22/5775.bin"
+"path": "22/5775.bin",
+"dur": 128,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\זרעא דיוסף - בן פורת יוסף - אלי פרידמן.mp3",
-"size": 4075956,
+"size": 4075984,
 "ext": "bin",
 "enc": 1,
 "id": 5776,
 "repo": "shiurim-a66",
-"path": "22/5776.bin"
+"path": "22/5776.bin",
+"dur": 254,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\חביבי - חזרח טיש.mp3",
-"size": 7981053,
+"size": 7981081,
 "ext": "bin",
 "enc": 1,
 "id": 5777,
 "repo": "shiurim-a66",
-"path": "22/5777.bin"
+"path": "22/5777.bin",
+"dur": 278,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\חביבי - יעקב שוואקי.mp3",
-"size": 5093533,
+"size": 5093561,
 "ext": "bin",
 "enc": 1,
 "id": 5778,
 "repo": "shiurim-a66",
-"path": "22/5778.bin"
+"path": "22/5778.bin",
+"dur": 316,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\חברא - דדי גראוכר.mp3",
-"size": 3334144,
+"size": 3334172,
 "ext": "bin",
 "enc": 1,
 "id": 5779,
 "repo": "shiurim-a66",
-"path": "22/5779.bin"
+"path": "22/5779.bin",
+"dur": 278,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\חגיגה - אהרון רזאל.mp3",
-"size": 6725428,
+"size": 6725456,
 "ext": "bin",
 "enc": 1,
 "id": 5780,
 "repo": "shiurim-a66",
-"path": "22/5780.bin"
+"path": "22/5780.bin",
+"dur": 420,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\חולת אהבה - נפתלי קמפה - ואהרלה סעמט.mp3",
-"size": 8075987,
+"size": 8076015,
 "ext": "bin",
 "enc": 1,
 "id": 5781,
 "repo": "shiurim-a66",
-"path": "22/5781.bin"
+"path": "22/5781.bin",
+"dur": 197,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\חזק - אברהם פריד.mp3",
-"size": 4372119,
+"size": 4372147,
 "ext": "bin",
 "enc": 1,
 "id": 5782,
 "repo": "shiurim-a66",
-"path": "22/5782.bin"
+"path": "22/5782.bin",
+"dur": 271,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\חלמתי חלום - ליפא שמעלצר.mp3",
-"size": 4578188,
+"size": 4578216,
 "ext": "bin",
 "enc": 1,
 "id": 5783,
 "repo": "shiurim-a66",
-"path": "22/5783.bin"
+"path": "22/5783.bin",
+"dur": 285,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\חנינא בני - אהרלה סעמט.mp3",
-"size": 5417691,
+"size": 5417719,
 "ext": "bin",
 "enc": 1,
 "id": 5784,
 "repo": "shiurim-a66",
-"path": "22/5784.bin"
+"path": "22/5784.bin",
+"dur": 289,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\חסדי השם - פרחי מיאמי.mp3",
-"size": 6755769,
+"size": 6755797,
 "ext": "bin",
 "enc": 1,
 "id": 5785,
 "repo": "shiurim-a66",
-"path": "22/5785.bin"
+"path": "22/5785.bin",
+"dur": 419,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\חסדי השם - שרוליק גינזברג.mp3",
-"size": 4758538,
+"size": 4758566,
 "ext": "bin",
 "enc": 1,
 "id": 5786,
 "repo": "shiurim-a66",
-"path": "22/5786.bin"
+"path": "22/5786.bin",
+"dur": 297,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\טאנץ - אברהם פריד.mp3",
-"size": 6468143,
+"size": 6468171,
 "ext": "bin",
 "enc": 1,
 "id": 5787,
 "repo": "shiurim-a66",
-"path": "22/5787.bin"
+"path": "22/5787.bin",
+"dur": 402,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\טוב להודות - מרדכי בן דוד.mp3",
-"size": 3303092,
+"size": 3303120,
 "ext": "bin",
 "enc": 1,
 "id": 5788,
 "repo": "shiurim-a66",
-"path": "22/5788.bin"
+"path": "22/5788.bin",
+"dur": 203,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\ידידים ירוממוך - אהרלה סעמט.mp3",
-"size": 5153873,
+"size": 5153901,
 "ext": "bin",
 "enc": 1,
 "id": 5789,
 "repo": "shiurim-a66",
-"path": "22/5789.bin"
+"path": "22/5789.bin",
+"dur": 215,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\יהא רעוא - אברהם פריד.mp3",
-"size": 3818602,
+"size": 3818630,
 "ext": "bin",
 "enc": 1,
 "id": 5790,
 "repo": "shiurim-a66",
-"path": "22/5790.bin"
+"path": "22/5790.bin",
+"dur": 239,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\יהא רעוא - אורייתא - שלמה כהן.mp3",
-"size": 7076126,
+"size": 7076154,
 "ext": "bin",
 "enc": 1,
 "id": 5791,
 "repo": "shiurim-a66",
-"path": "22/5791.bin"
+"path": "22/5791.bin",
+"dur": 295,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\יהא רעוא - מרדכי בן דוד.mp3",
-"size": 4793982,
+"size": 4794010,
 "ext": "bin",
 "enc": 1,
 "id": 5792,
 "repo": "shiurim-a66",
-"path": "22/5792.bin"
+"path": "22/5792.bin",
+"dur": 299,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\יהא רעוא - רננו חסידים.mp3",
-"size": 5555268,
+"size": 5555296,
 "ext": "bin",
 "enc": 1,
 "id": 5793,
 "repo": "shiurim-a66",
-"path": "22/5793.bin"
+"path": "22/5793.bin",
+"dur": 347,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\יהא שלמא - ישיבה בויס.mp3",
-"size": 2994632,
+"size": 2994660,
 "ext": "bin",
 "enc": 1,
 "id": 5794,
 "repo": "shiurim-a66",
-"path": "22/5794.bin"
+"path": "22/5794.bin",
+"dur": 184,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\יהא שלמא - עמית ליסטוונד.mp3",
-"size": 4030817,
+"size": 4030845,
 "ext": "bin",
 "enc": 1,
 "id": 5795,
 "repo": "shiurim-a66",
-"path": "22/5795.bin"
+"path": "22/5795.bin",
+"dur": 248,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\יהודה בן תימא - יידל וורדיגר.mp3",
-"size": 4995873,
+"size": 4995901,
 "ext": "bin",
 "enc": 1,
 "id": 5796,
 "repo": "shiurim-a66",
-"path": "22/5796.bin"
+"path": "22/5796.bin",
+"dur": 307,
+"staged": true,
+"pushed": true
 },
 {
 "rel": "22 - שירו למלך\\‏‏אוסף השירים - פרק  הקיצביים\\יהללו - אברהם פריד.mp3",
@@ -66954,8 +67236,9 @@
 "cleaned": true
 },
 "shiurim-a66": {
-"created": false,
-"pages": false
+"created": true,
+"pages": true,
+"cleaned": true
 },
 "shiurim-a67": {
 "created": false,
