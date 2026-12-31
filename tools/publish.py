@@ -379,17 +379,19 @@ def shiru_words(items):
             more = json.load(fh)
         for x in items:
             e = more.get(str(x["i"]))
-            if not e or ("w" in x and "w" not in e):
+            if not e or ("w" in x and "w" not in e and "g" not in e):
                 continue
+            if "g" in e:            # [קישור למסמך בדרייב, בטוח]
+                x["g"] = e["g"]
             if "w" in e:
                 key = tuple(e["w"])
                 if key not in pos:
                     pos[key] = len(out)
                     out.append(e["w"])
                 x["w"] = pos[key]
-            elif "l" in e:
+            if "l" in e:
                 x["l"] = e["l"]
-            else:
+            if "q" in e and "w" not in x:
                 x["q"] = e["q"]
     return out
 

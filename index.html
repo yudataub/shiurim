@@ -85,6 +85,7 @@ main{max-width:1180px;margin:0 auto;padding:28px 16px}
 .lesson .dur{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .wbtn{flex:none;border:1px solid #e3d3b0;background:#fffaf0;color:#6b4e16;border-radius:999px;padding:5px 11px;font:inherit;font-size:.8rem;line-height:1.2;white-space:nowrap;text-decoration:none;cursor:pointer}
 .wbtn:hover,.wbtn[aria-expanded=true]{background:#fbe9c3}
+.wbs{display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end;flex:none}
 .wbtn.s{border-style:dashed;color:var(--muted)}
 .balloon{position:fixed;z-index:60;width:min(420px,calc(100vw - 16px));max-height:min(520px,calc(100vh - 16px));display:flex;flex-direction:column;background:#fffaf0;border:1px solid #d9c08a;border-radius:14px;box-shadow:0 14px 40px rgba(40,25,0,.28);overflow:hidden}
 .balloon .bh{display:flex;align-items:center;gap:10px;padding:9px 14px;background:#f7ead0;font-size:.92rem}
@@ -151,6 +152,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 16px}
   .pl-title{text-align:center}
   .vh{flex-wrap:wrap}
   .playall{margin-inline-start:0}
+  .wbs{flex-direction:column;align-items:stretch;text-align:center}
   body{padding-bottom:200px}
   .toast{bottom:210px}
 }
@@ -323,12 +325,16 @@ function lessonRow(x,q,showTopic){
     wordsBtn(x)+'<span class="dur">'+(x.d?fmt(x.d):"")+'</span></div>';
 }
 // 31.12.2026: מילים לשירי "שירו למלך" – מהמקורות בלבד; לשאר השירים קישור לחיפוש
-var SITES={C:"CMusic",T:"Tab4U",J:"Jyrics",H:"הידברות",E:"משרד החינוך",K:"כל רגע",Y:"YouTube",S:"שירונט",D:"הדרייב שלי"};
+var SITES={C:"CMusic",T:"Tab4U",J:"Jyrics",H:"הידברות",E:"משרד החינוך",K:"כל רגע",Y:"YouTube",S:"שירונט",Z:"Zemirot Database"};
 function wordsBtn(x){
   if(!(window.WORDS||[]).length)return "";
-  if(x.w!=null)return '<button class="wbtn" aria-expanded="false">📜 מילים</button>';
-  if(x.l&&x.l[1]==="C")return '<button class="wbtn" data-site="1" aria-expanded="false">📜 מילים</button>';
-  if(x.l)return '<a class="wbtn" target="_blank" rel="noopener noreferrer" title="'+(x.l[2]?"":"כנראה, לפי שם השיר · ")+'המילים באתר '+SITES[x.l[1]]+'" href="'+esc(x.l[0])+'">📜 מילים ↗</a>';
+  // 31.12.2026: עד שלושה כפתורים – המילים עצמן, העמוד ברשת (l), והמסמך בדרייב (g)
+  var o=[],two=x.w!=null,n=two?"🌐 אתר":"📜 מילים",m=x.l&&(x.l[2]?"":"כנראה, לפי שם השיר · ")+"המילים באתר "+SITES[x.l[1]];
+  if(two)o.push('<button class="wbtn" aria-expanded="false">📜 מילים</button>');
+  if(x.l&&x.l[1]==="C")o.push('<button class="wbtn" data-site="1" aria-expanded="false" title="'+m+'">'+n+'</button>');
+  else if(x.l)o.push('<a class="wbtn" target="_blank" rel="noopener noreferrer" title="'+m+'" href="'+esc(x.l[0])+'">'+n+' ↗</a>');
+  if(x.g)o.push('<a class="wbtn" target="_blank" rel="noopener noreferrer" title="'+(x.g[1]?"":"כנראה אלה המילים · ")+'המילים במסמך בדרייב שלי" href="'+esc(x.g[0])+'">📄 דרייב ↗</a>');
+  if(o.length)return o.length>1?'<span class="wbs">'+o.join("")+'</span>':o[0];
   if(!x.k&&!x.q)return "";
   return '<a class="wbtn s" target="_blank" rel="noopener noreferrer" title="חיפוש המילים בגוגל" href="https://www.google.com/search?q='+encodeURIComponent("מילים לשיר "+(x.q||x.t).replace(/\s+[-–]\s*|\s*[-–]\s+/g," "))+'">🔍 חיפוש מילים</a>';
 }
@@ -342,7 +348,7 @@ function openBalloon(b,pin){
   bal=document.createElement("div");bal.className="balloon";bal.setAttribute("role","dialog");bal.setAttribute("aria-label","מילות השיר");
   var h=document.createElement("div"),t=document.createElement("b"),c=document.createElement("button"),s=document.createElement("small");
   h.className="bh";t.textContent=x.t;c.textContent="✕";c.setAttribute("aria-label","סגירה");c.onclick=closeBalloon;h.appendChild(t);
-  if(x.w!=null){
+  if(!b.dataset.site){
     var w=window.WORDS[x.w],d=document.createElement("div");d.className="bt";d.textContent=w[0];
     s.textContent="מקור: "+w[1]+(w[2]?"":" · כנראה אלה המילים (לפי שם השיר)");
     h.appendChild(c);bal.append(h,d,s);
